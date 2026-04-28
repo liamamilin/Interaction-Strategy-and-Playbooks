@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Goal, Starting Position, and Desired State – Interaction Strategy and Playbooks</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./cp3.html" rel="next">
+<link href="./cp1.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p1.html">Part I — From Action to Sequence</a></li><li class="breadcrumb-item"><a href="./cp2.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Goal, Starting Position, and Desired State</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Interaction Strategy and Playbooks</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Preface</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part I — From Action to Sequence</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">What Is an Interaction Playbook?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp2.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Goal, Starting Position, and Desired State</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Sequence, Feedback, and Adjustment</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part II — Playbook Design</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Counterpart Modeling</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Mechanics Selection</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Ethical Boundary and Exit Condition</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part IV — Position and Influence Playbooks</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Trust-Building Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Relationship-Deepening Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Relationship-Repair Playbook</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Position and Influence Playbooks</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Reputation-Building Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Advantage-Building Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Persuasion Playbook</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part V — Attraction and Emotional Movement Playbooks</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Attraction Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Distance and Tension Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Seducer Archetype as Playbook</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part VI — Strategic Playbook Intelligence</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Negotiation Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Alliance-Building Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Playbook Review and Iteration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="1">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#the-three-coordinates" id="toc-the-three-coordinates" class="nav-link active" data-scroll-target="#the-three-coordinates"><span class="header-section-number">4</span> The Three Coordinates</a></li>
+  <li><a href="#goal-is-not-impulse" id="toc-goal-is-not-impulse" class="nav-link" data-scroll-target="#goal-is-not-impulse"><span class="header-section-number">5</span> Goal Is Not Impulse</a></li>
+  <li><a href="#types-of-interaction-goals" id="toc-types-of-interaction-goals" class="nav-link" data-scroll-target="#types-of-interaction-goals"><span class="header-section-number">6</span> Types of Interaction Goals</a>
+  <ul class="collapse">
+  <li><a href="#clarification-goals" id="toc-clarification-goals" class="nav-link" data-scroll-target="#clarification-goals"><span class="header-section-number">6.1</span> 1. Clarification Goals</a></li>
+  <li><a href="#trust-goals" id="toc-trust-goals" class="nav-link" data-scroll-target="#trust-goals"><span class="header-section-number">6.2</span> 2. Trust Goals</a></li>
+  <li><a href="#repair-goals" id="toc-repair-goals" class="nav-link" data-scroll-target="#repair-goals"><span class="header-section-number">6.3</span> 3. Repair Goals</a></li>
+  <li><a href="#coordination-goals" id="toc-coordination-goals" class="nav-link" data-scroll-target="#coordination-goals"><span class="header-section-number">6.4</span> 4. Coordination Goals</a></li>
+  <li><a href="#influence-goals" id="toc-influence-goals" class="nav-link" data-scroll-target="#influence-goals"><span class="header-section-number">6.5</span> 5. Influence Goals</a></li>
+  <li><a href="#attraction-goals" id="toc-attraction-goals" class="nav-link" data-scroll-target="#attraction-goals"><span class="header-section-number">6.6</span> 6. Attraction Goals</a></li>
+  <li><a href="#negotiation-goals" id="toc-negotiation-goals" class="nav-link" data-scroll-target="#negotiation-goals"><span class="header-section-number">6.7</span> 7. Negotiation Goals</a></li>
+  <li><a href="#alliance-goals" id="toc-alliance-goals" class="nav-link" data-scroll-target="#alliance-goals"><span class="header-section-number">6.8</span> 8. Alliance Goals</a></li>
+  </ul></li>
+  <li><a href="#goal-must-be-relational-not-merely-personal" id="toc-goal-must-be-relational-not-merely-personal" class="nav-link" data-scroll-target="#goal-must-be-relational-not-merely-personal"><span class="header-section-number">7</span> Goal Must Be Relational, Not Merely Personal</a></li>
+  <li><a href="#starting-position" id="toc-starting-position" class="nav-link" data-scroll-target="#starting-position"><span class="header-section-number">8</span> Starting Position</a></li>
+  <li><a href="#elements-of-starting-position" id="toc-elements-of-starting-position" class="nav-link" data-scroll-target="#elements-of-starting-position"><span class="header-section-number">9</span> Elements of Starting Position</a>
+  <ul class="collapse">
+  <li><a href="#trust-level" id="toc-trust-level" class="nav-link" data-scroll-target="#trust-level"><span class="header-section-number">9.1</span> 1. Trust Level</a></li>
+  <li><a href="#emotional-tone" id="toc-emotional-tone" class="nav-link" data-scroll-target="#emotional-tone"><span class="header-section-number">9.2</span> 2. Emotional Tone</a></li>
+  <li><a href="#relational-distance" id="toc-relational-distance" class="nav-link" data-scroll-target="#relational-distance"><span class="header-section-number">9.3</span> 3. Relational Distance</a></li>
+  <li><a href="#history" id="toc-history" class="nav-link" data-scroll-target="#history"><span class="header-section-number">9.4</span> 4. History</a></li>
+  <li><a href="#power-and-position" id="toc-power-and-position" class="nav-link" data-scroll-target="#power-and-position"><span class="header-section-number">9.5</span> 5. Power and Position</a></li>
+  <li><a href="#need-and-stakes" id="toc-need-and-stakes" class="nav-link" data-scroll-target="#need-and-stakes"><span class="header-section-number">9.6</span> 6. Need and Stakes</a></li>
+  <li><a href="#available-attention" id="toc-available-attention" class="nav-link" data-scroll-target="#available-attention"><span class="header-section-number">9.7</span> 7. Available Attention</a></li>
+  <li><a href="#boundary-signals" id="toc-boundary-signals" class="nav-link" data-scroll-target="#boundary-signals"><span class="header-section-number">9.8</span> 8. Boundary Signals</a></li>
+  </ul></li>
+  <li><a href="#desired-state" id="toc-desired-state" class="nav-link" data-scroll-target="#desired-state"><span class="header-section-number">10</span> Desired State</a></li>
+  <li><a href="#criteria-for-a-good-desired-state" id="toc-criteria-for-a-good-desired-state" class="nav-link" data-scroll-target="#criteria-for-a-good-desired-state"><span class="header-section-number">11</span> Criteria for a Good Desired State</a>
+  <ul class="collapse">
+  <li><a href="#it-is-realistic" id="toc-it-is-realistic" class="nav-link" data-scroll-target="#it-is-realistic"><span class="header-section-number">11.1</span> 1. It Is Realistic</a></li>
+  <li><a href="#it-is-observable" id="toc-it-is-observable" class="nav-link" data-scroll-target="#it-is-observable"><span class="header-section-number">11.2</span> 2. It Is Observable</a></li>
+  <li><a href="#it-preserves-agency" id="toc-it-preserves-agency" class="nav-link" data-scroll-target="#it-preserves-agency"><span class="header-section-number">11.3</span> 3. It Preserves Agency</a></li>
+  <li><a href="#it-fits-the-relationship" id="toc-it-fits-the-relationship" class="nav-link" data-scroll-target="#it-fits-the-relationship"><span class="header-section-number">11.4</span> 4. It Fits the Relationship</a></li>
+  <li><a href="#it-includes-a-stop-condition" id="toc-it-includes-a-stop-condition" class="nav-link" data-scroll-target="#it-includes-a-stop-condition"><span class="header-section-number">11.5</span> 5. It Includes a Stop Condition</a></li>
+  </ul></li>
+  <li><a href="#the-gap-between-starting-position-and-desired-state" id="toc-the-gap-between-starting-position-and-desired-state" class="nav-link" data-scroll-target="#the-gap-between-starting-position-and-desired-state"><span class="header-section-number">12</span> The Gap Between Starting Position and Desired State</a></li>
+  <li><a href="#intermediate-states" id="toc-intermediate-states" class="nav-link" data-scroll-target="#intermediate-states"><span class="header-section-number">13</span> Intermediate States</a></li>
+  <li><a href="#wrong-goal-wrong-sequence" id="toc-wrong-goal-wrong-sequence" class="nav-link" data-scroll-target="#wrong-goal-wrong-sequence"><span class="header-section-number">14</span> Wrong Goal, Wrong Sequence</a></li>
+  <li><a href="#goal-legitimacy" id="toc-goal-legitimacy" class="nav-link" data-scroll-target="#goal-legitimacy"><span class="header-section-number">15</span> Goal Legitimacy</a></li>
+  <li><a href="#diagnostic-questions-before-designing-a-playbook" id="toc-diagnostic-questions-before-designing-a-playbook" class="nav-link" data-scroll-target="#diagnostic-questions-before-designing-a-playbook"><span class="header-section-number">16</span> Diagnostic Questions Before Designing a Playbook</a></li>
+  <li><a href="#example-defining-a-trust-building-playbook" id="toc-example-defining-a-trust-building-playbook" class="nav-link" data-scroll-target="#example-defining-a-trust-building-playbook"><span class="header-section-number">17</span> Example: Defining a Trust-Building Playbook</a></li>
+  <li><a href="#example-defining-a-repair-playbook" id="toc-example-defining-a-repair-playbook" class="nav-link" data-scroll-target="#example-defining-a-repair-playbook"><span class="header-section-number">18</span> Example: Defining a Repair Playbook</a></li>
+  <li><a href="#example-defining-an-attraction-playbook" id="toc-example-defining-an-attraction-playbook" class="nav-link" data-scroll-target="#example-defining-an-attraction-playbook"><span class="header-section-number">19</span> Example: Defining an Attraction Playbook</a></li>
+  <li><a href="#example-defining-a-negotiation-playbook" id="toc-example-defining-a-negotiation-playbook" class="nav-link" data-scroll-target="#example-defining-a-negotiation-playbook"><span class="header-section-number">20</span> Example: Defining a Negotiation Playbook</a></li>
+  <li><a href="#desired-state-versus-outcome" id="toc-desired-state-versus-outcome" class="nav-link" data-scroll-target="#desired-state-versus-outcome"><span class="header-section-number">21</span> Desired State Versus Outcome</a></li>
+  <li><a href="#the-starting-position-may-change-during-the-playbook" id="toc-the-starting-position-may-change-during-the-playbook" class="nav-link" data-scroll-target="#the-starting-position-may-change-during-the-playbook"><span class="header-section-number">22</span> The Starting Position May Change During the Playbook</a></li>
+  <li><a href="#the-first-movement-should-be-proportional" id="toc-the-first-movement-should-be-proportional" class="nav-link" data-scroll-target="#the-first-movement-should-be-proportional"><span class="header-section-number">23</span> The First Movement Should Be Proportional</a></li>
+  <li><a href="#the-design-formula" id="toc-the-design-formula" class="nav-link" data-scroll-target="#the-design-formula"><span class="header-section-number">24</span> The Design Formula</a></li>
+  <li><a href="#common-errors" id="toc-common-errors" class="nav-link" data-scroll-target="#common-errors"><span class="header-section-number">25</span> Common Errors</a>
+  <ul class="collapse">
+  <li><a href="#error-1-acting-before-diagnosing" id="toc-error-1-acting-before-diagnosing" class="nav-link" data-scroll-target="#error-1-acting-before-diagnosing"><span class="header-section-number">25.1</span> Error 1: Acting Before Diagnosing</a></li>
+  <li><a href="#error-2-choosing-a-desired-state-that-is-too-far-away" id="toc-error-2-choosing-a-desired-state-that-is-too-far-away" class="nav-link" data-scroll-target="#error-2-choosing-a-desired-state-that-is-too-far-away"><span class="header-section-number">25.2</span> Error 2: Choosing a Desired State That Is Too Far Away</a></li>
+  <li><a href="#error-3-ignoring-the-other-persons-desired-state" id="toc-error-3-ignoring-the-other-persons-desired-state" class="nav-link" data-scroll-target="#error-3-ignoring-the-other-persons-desired-state"><span class="header-section-number">25.3</span> Error 3: Ignoring the Other Person’s Desired State</a></li>
+  <li><a href="#error-4-misreading-politeness-as-openness" id="toc-error-4-misreading-politeness-as-openness" class="nav-link" data-scroll-target="#error-4-misreading-politeness-as-openness"><span class="header-section-number">25.4</span> Error 4: Misreading Politeness as Openness</a></li>
+  <li><a href="#error-5-treating-resistance-as-an-obstacle-instead-of-information" id="toc-error-5-treating-resistance-as-an-obstacle-instead-of-information" class="nav-link" data-scroll-target="#error-5-treating-resistance-as-an-obstacle-instead-of-information"><span class="header-section-number">25.5</span> Error 5: Treating Resistance as an Obstacle Instead of Information</a></li>
+  <li><a href="#error-6-confusing-preferred-outcome-with-ethical-desired-state" id="toc-error-6-confusing-preferred-outcome-with-ethical-desired-state" class="nav-link" data-scroll-target="#error-6-confusing-preferred-outcome-with-ethical-desired-state"><span class="header-section-number">25.6</span> Error 6: Confusing Preferred Outcome With Ethical Desired State</a></li>
+  </ul></li>
+  <li><a href="#a-minimal-playbook-design-sheet" id="toc-a-minimal-playbook-design-sheet" class="nav-link" data-scroll-target="#a-minimal-playbook-design-sheet"><span class="header-section-number">26</span> A Minimal Playbook Design Sheet</a></li>
+  <li><a href="#chapter-summary" id="toc-chapter-summary" class="nav-link" data-scroll-target="#chapter-summary"><span class="header-section-number">27</span> Chapter Summary</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p1.html">Part I — From Action to Sequence</a></li><li class="breadcrumb-item"><a href="./cp2.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Goal, Starting Position, and Desired State</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Goal, Starting Position, and Desired State</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>A playbook cannot begin with action.</p>
+<p>It must begin with orientation.</p>
+<p>Before deciding what to say, when to move, whether to explain, whether to wait, whether to repair, whether to escalate, or whether to withdraw, we must first define three coordinates:</p>
+<pre><code>Goal
+Starting Position
+Desired State</code></pre>
+<p>These three coordinates form the first design frame of any interaction playbook.</p>
+<p>They answer:</p>
+<pre><code>What movement is intended?
+Where is the relationship now?
+Where should it move?</code></pre>
+<p>Without these coordinates, interaction becomes impulsive.</p>
+<p>A person may act from anxiety, desire, pride, fear, guilt, anger, loneliness, or ambition without knowing what movement they are actually creating.</p>
+<p>They may apologize when clarification is needed.<br>
+They may persuade when trust is absent.<br>
+They may withdraw when repair is possible.<br>
+They may intensify when the other person needs space.<br>
+They may explain when acknowledgment is required.<br>
+They may pursue a desired state that the other person does not want.</p>
+<p>A playbook begins by stopping this confusion.</p>
+<p>It asks:</p>
+<pre><code>What is the current relational state?
+What movement is appropriate?
+What state would be better, possible, and ethical?</code></pre>
+<p>Only after these questions are answered can a sequence be designed.</p>
+<hr>
+<section id="the-three-coordinates" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> The Three Coordinates</h1>
+<p>Every playbook begins with a simple model:</p>
+<pre><code>Starting Position
+→ Goal
+→ Desired State</code></pre>
+<p>But this model must be understood carefully.</p>
+<p>The <strong>starting position</strong> is the current relational condition.</p>
+<p>It includes:</p>
+<pre><code>trust level
+emotional tone
+history
+power balance
+distance
+expectation
+risk
+misunderstanding
+available attention
+existing tension</code></pre>
+<p>The <strong>goal</strong> is the intended movement.</p>
+<p>It defines what kind of change the playbook is trying to support.</p>
+<p>The <strong>desired state</strong> is the relational condition that should exist after successful movement.</p>
+<p>It includes what should become clearer, safer, more stable, more honest, more coordinated, more attractive, more trusted, or more resolved.</p>
+<p>For example:</p>
+<pre><code>Starting Position:
+There is uncertainty and low trust.
+
+Goal:
+Build basic reliability.
+
+Desired State:
+The other person has enough evidence to treat me as consistent and safe in this context.</code></pre>
+<p>Or:</p>
+<pre><code>Starting Position:
+There has been conflict and emotional rupture.
+
+Goal:
+Repair the relationship.
+
+Desired State:
+The harm has been acknowledged, responsibility has been taken, and future behavior is more trustworthy.</code></pre>
+<p>Or:</p>
+<pre><code>Starting Position:
+Two people have separate interests and possible conflict.
+
+Goal:
+Negotiate.
+
+Desired State:
+Both sides understand interests, trade-offs, options, and a possible agreement.</code></pre>
+<p>This structure gives interaction direction.</p>
+<p>It prevents the playbook from becoming a collection of tactics.</p>
+<hr>
+</section>
+<section id="goal-is-not-impulse" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Goal Is Not Impulse</h1>
+<p>The first danger is confusing a goal with an impulse.</p>
+<p>An impulse says:</p>
+<pre><code>I want attention.
+I want reassurance.
+I want control.
+I want to win.
+I want them to respond.
+I want them to admit I am right.
+I want them to like me.
+I want the discomfort to stop.</code></pre>
+<p>A goal says:</p>
+<pre><code>What relational movement is appropriate here?</code></pre>
+<p>This distinction is crucial.</p>
+<p>Many interactions fail because the visible action is driven by an unexamined impulse.</p>
+<p>A person says they want to “communicate,” but they actually want to force agreement.<br>
+A person says they want to “repair,” but they actually want quick forgiveness.<br>
+A person says they want “clarity,” but they actually want emotional certainty.<br>
+A person says they want to “help,” but they actually want influence.<br>
+A person says they want “honesty,” but they actually want to release anger without responsibility.</p>
+<p>A playbook must convert impulse into a legitimate goal.</p>
+<p>This requires asking:</p>
+<pre><code>What am I really trying to move?
+Is this movement good for the relationship?
+Is it good for the other person?
+Is it good for reality?
+Is it ethically acceptable?</code></pre>
+<p>Not every desire deserves a playbook.</p>
+<p>Some desires should be examined, regulated, or abandoned.</p>
+<hr>
+</section>
+<section id="types-of-interaction-goals" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Types of Interaction Goals</h1>
+<p>Interaction goals can be classified by the kind of relational movement they intend.</p>
+<section id="clarification-goals" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="clarification-goals"><span class="header-section-number">6.1</span> 1. Clarification Goals</h2>
+<p>Clarification goals move from confusion to shared understanding.</p>
+<pre><code>from misunderstanding to clarity
+from ambiguity to explicit meaning
+from assumption to confirmation
+from vague tension to named issue</code></pre>
+<p>These goals require questions, restatement, careful listening, and low-defensiveness.</p>
+<p>They are appropriate when the main problem is not conflict itself, but uncertainty about what is happening.</p>
+</section>
+<section id="trust-goals" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="trust-goals"><span class="header-section-number">6.2</span> 2. Trust Goals</h2>
+<p>Trust goals move from uncertainty to reliability.</p>
+<pre><code>from doubt to evidence
+from risk to predictability
+from distance to cautious openness
+from suspicion to earned confidence</code></pre>
+<p>These goals require consistency, restraint, follow-through, and time.</p>
+<p>Trust cannot be demanded. It must be demonstrated.</p>
+</section>
+<section id="repair-goals" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="repair-goals"><span class="header-section-number">6.3</span> 3. Repair Goals</h2>
+<p>Repair goals move from rupture to possible restoration.</p>
+<pre><code>from harm to acknowledgment
+from defensiveness to responsibility
+from injury to changed behavior
+from broken confidence to cautious rebuilding</code></pre>
+<p>These goals require humility, accountability, and respect for the other person’s pace.</p>
+<p>Repair is not the same as making the other person forgive.</p>
+</section>
+<section id="coordination-goals" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="coordination-goals"><span class="header-section-number">6.4</span> 4. Coordination Goals</h2>
+<p>Coordination goals move from separate action to aligned action.</p>
+<pre><code>from scattered effort to role clarity
+from uncertainty to agreement
+from individual intention to shared plan
+from friction to cooperation</code></pre>
+<p>These goals require explicit roles, expectations, timing, and confirmation.</p>
+</section>
+<section id="influence-goals" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="influence-goals"><span class="header-section-number">6.5</span> 5. Influence Goals</h2>
+<p>Influence goals move from attention to changed judgment or choice.</p>
+<pre><code>from indifference to relevance
+from doubt to consideration
+from resistance to openness
+from option confusion to decision</code></pre>
+<p>These goals require credibility, framing, evidence, timing, and respect for autonomy.</p>
+<p>Influence becomes unethical when it removes meaningful choice.</p>
+</section>
+<section id="attraction-goals" class="level2" data-number="6.6">
+<h2 data-number="6.6" class="anchored" data-anchor-id="attraction-goals"><span class="header-section-number">6.6</span> 6. Attraction Goals</h2>
+<p>Attraction goals move from attention to curiosity, investment, and voluntary approach.</p>
+<pre><code>from notice to interest
+from interest to emotional rhythm
+from rhythm to mutual investment
+from possibility to chosen closeness</code></pre>
+<p>These goals require mutuality, pacing, sensitivity, and boundary awareness.</p>
+<p>Attraction cannot be legitimate if it depends on pressure, deception, or manufactured insecurity.</p>
+</section>
+<section id="negotiation-goals" class="level2" data-number="6.7">
+<h2 data-number="6.7" class="anchored" data-anchor-id="negotiation-goals"><span class="header-section-number">6.7</span> 7. Negotiation Goals</h2>
+<p>Negotiation goals move from conflict or difference to workable agreement.</p>
+<pre><code>from position to interest
+from demand to trade-off
+from conflict to option design
+from tension to agreement or clean non-agreement</code></pre>
+<p>These goals require interest discovery, concession logic, leverage awareness, and exit conditions.</p>
+</section>
+<section id="alliance-goals" class="level2" data-number="6.8">
+<h2 data-number="6.8" class="anchored" data-anchor-id="alliance-goals"><span class="header-section-number">6.8</span> 8. Alliance Goals</h2>
+<p>Alliance goals move from separate actors to coordinated commitment.</p>
+<pre><code>from parallel concern to shared concern
+from weak connection to mutual commitment
+from individual effort to combined action
+from loose agreement to durable coordination</code></pre>
+<p>These goals require shared stakes, trust, role clarity, and commitment management.</p>
+<hr>
+</section>
+</section>
+<section id="goal-must-be-relational-not-merely-personal" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> Goal Must Be Relational, Not Merely Personal</h1>
+<p>A personal goal asks:</p>
+<pre><code>What do I want?</code></pre>
+<p>A relational goal asks:</p>
+<pre><code>What movement can happen between us?</code></pre>
+<p>This difference matters.</p>
+<p>A person may personally want closeness, but the relationship may not support closeness yet.<br>
+A person may personally want forgiveness, but the other person may still need anger and distance.<br>
+A person may personally want agreement, but the conflict may require clearer interests first.<br>
+A person may personally want attraction, but the other person may not show reciprocal interest.<br>
+A person may personally want influence, but they may not have enough credibility.</p>
+<p>A playbook must be designed around the relational field, not just the private desire of one actor.</p>
+<p>The goal must account for both sides.</p>
+<p>A better goal statement looks like this:</p>
+<pre><code>Given the current state of the relationship, I want to support a movement from X to Y, while preserving the other person’s agency and boundary.</code></pre>
+<p>For example:</p>
+<pre><code>Given the current uncertainty between us, I want to support a movement from polite distance to basic familiarity, while allowing the other person to choose their level of openness.</code></pre>
+<p>Or:</p>
+<pre><code>Given the recent conflict, I want to support a movement from defensiveness to acknowledgment and clarity, without forcing immediate forgiveness.</code></pre>
+<p>Or:</p>
+<pre><code>Given our different interests, I want to support a movement from positional conflict to a clearer understanding of trade-offs and possible agreement.</code></pre>
+<p>This kind of goal is structurally stronger and ethically safer.</p>
+<hr>
+</section>
+<section id="starting-position" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> Starting Position</h1>
+<p>The starting position is the current state of the interaction or relationship.</p>
+<p>It answers:</p>
+<pre><code>Where are we now?</code></pre>
+<p>This is often the most neglected part of interaction.</p>
+<p>People frequently design actions based on where they wish the relationship were, not where it actually is.</p>
+<p>They act as if trust exists when it does not.<br>
+They act as if closeness exists when the other person still feels distance.<br>
+They act as if conflict is resolved when harm is still active.<br>
+They act as if persuasion is possible when credibility is absent.<br>
+They act as if attraction is mutual when only attention exists.<br>
+They act as if alliance exists when there is only temporary agreement.</p>
+<p>A wrong starting position produces a wrong playbook.</p>
+<p>If the starting position is misread, even good mechanics may fail.</p>
+<hr>
+</section>
+<section id="elements-of-starting-position" class="level1" data-number="9">
+<h1 data-number="9"><span class="header-section-number">9</span> Elements of Starting Position</h1>
+<p>The starting position should be diagnosed through several dimensions.</p>
+<section id="trust-level" class="level2" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="trust-level"><span class="header-section-number">9.1</span> 1. Trust Level</h2>
+<p>Trust defines how much risk the other person is willing to take with us.</p>
+<p>Questions:</p>
+<pre><code>Do they see me as reliable?
+Do they believe my words?
+Do they expect consistency?
+Do they feel safe being honest?
+Do they believe I will respect boundaries?</code></pre>
+<p>Low trust requires small, verifiable actions.<br>
+Medium trust allows more direct conversation.<br>
+High trust allows greater vulnerability, influence, and coordination.</p>
+<p>A common mistake is using high-trust actions in a low-trust field.</p>
+<p>For example:</p>
+<pre><code>asking for vulnerability before reliability
+asking for forgiveness before accountability
+asking for commitment before consistency
+asking for belief before evidence</code></pre>
+</section>
+<section id="emotional-tone" class="level2" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="emotional-tone"><span class="header-section-number">9.2</span> 2. Emotional Tone</h2>
+<p>Emotional tone describes the current affective climate.</p>
+<p>It may be:</p>
+<pre><code>warm
+cold
+tense
+uncertain
+playful
+defensive
+curious
+tired
+angry
+guarded
+open</code></pre>
+<p>Tone determines what kind of movement is possible.</p>
+<p>A tense field may need safety before depth.<br>
+A playful field may allow light testing.<br>
+A defensive field may need acknowledgment before explanation.<br>
+A tired field may need postponement, not persuasion.</p>
+</section>
+<section id="relational-distance" class="level2" data-number="9.3">
+<h2 data-number="9.3" class="anchored" data-anchor-id="relational-distance"><span class="header-section-number">9.3</span> 3. Relational Distance</h2>
+<p>Relational distance describes how close or far the relationship currently is.</p>
+<p>It may include:</p>
+<pre><code>strangers
+acquaintances
+colleagues
+friends
+close friends
+romantic possibility
+partners
+strained relationship
+former relationship
+rivals
+allies</code></pre>
+<p>Distance affects permission.</p>
+<p>What is appropriate between close friends may be invasive between acquaintances.<br>
+What is normal between collaborators may be too transactional in intimacy.<br>
+What is acceptable in negotiation may be destructive in repair.</p>
+</section>
+<section id="history" class="level2" data-number="9.4">
+<h2 data-number="9.4" class="anchored" data-anchor-id="history"><span class="header-section-number">9.4</span> 4. History</h2>
+<p>History carries memory.</p>
+<p>It includes:</p>
+<pre><code>past trust
+past harm
+promises kept
+promises broken
+previous conflict
+shared success
+patterns of avoidance
+patterns of care</code></pre>
+<p>History changes the meaning of present action.</p>
+<p>A small apology after repeated harm may not mean much.<br>
+A small reliable action after long inconsistency may be treated cautiously.<br>
+A direct statement from a trusted person may feel clear.<br>
+The same statement from an unreliable person may feel suspicious.</p>
+<p>A playbook must respect accumulated memory.</p>
+</section>
+<section id="power-and-position" class="level2" data-number="9.5">
+<h2 data-number="9.5" class="anchored" data-anchor-id="power-and-position"><span class="header-section-number">9.5</span> 5. Power and Position</h2>
+<p>Power affects risk.</p>
+<p>Questions:</p>
+<pre><code>Who has more status?
+Who has more options?
+Who depends on whom?
+Who can punish, exclude, reward, or withdraw?
+Who has social support?
+Who controls access, information, or resources?</code></pre>
+<p>The same action can mean different things depending on power.</p>
+<p>A request from a weaker position may feel vulnerable.<br>
+A request from a stronger position may feel like pressure.<br>
+A silence from a dependent person may mean fear.<br>
+A silence from a high-power person may mean control.</p>
+<p>Ethical playbooks must account for asymmetry.</p>
+</section>
+<section id="need-and-stakes" class="level2" data-number="9.6">
+<h2 data-number="9.6" class="anchored" data-anchor-id="need-and-stakes"><span class="header-section-number">9.6</span> 6. Need and Stakes</h2>
+<p>Need changes intensity.</p>
+<p>Questions:</p>
+<pre><code>What does each person need?
+What is at stake emotionally, socially, materially, or strategically?
+What would be lost if this fails?
+What would be gained if it succeeds?</code></pre>
+<p>High stakes require more care.</p>
+<p>A casual misunderstanding may need simple clarification.<br>
+A major rupture may need slow repair.<br>
+A negotiation involving serious loss may need formal structure.<br>
+An attraction sequence involving emotional vulnerability requires especially strong boundary awareness.</p>
+</section>
+<section id="available-attention" class="level2" data-number="9.7">
+<h2 data-number="9.7" class="anchored" data-anchor-id="available-attention"><span class="header-section-number">9.7</span> 7. Available Attention</h2>
+<p>Not every moment can support serious interaction.</p>
+<p>Questions:</p>
+<pre><code>Is the other person available?
+Are they distracted?
+Are they emotionally overloaded?
+Is this the right medium?
+Is there enough time?
+Is there privacy?
+Is there an audience?</code></pre>
+<p>A good playbook can fail because the timing is wrong.</p>
+<p>Some conversations require space.<br>
+Some need written clarity.<br>
+Some need face-to-face tone.<br>
+Some should not happen in public.<br>
+Some should not happen when one person is exhausted.</p>
+</section>
+<section id="boundary-signals" class="level2" data-number="9.8">
+<h2 data-number="9.8" class="anchored" data-anchor-id="boundary-signals"><span class="header-section-number">9.8</span> 8. Boundary Signals</h2>
+<p>Boundary signals show what should not be crossed.</p>
+<p>They may include:</p>
+<pre><code>short replies
+avoidance
+hesitation
+explicit refusal
+topic change
+physical distance
+defensiveness
+lack of reciprocity
+repeated delay
+emotional shutdown</code></pre>
+<p>Boundary signals must be treated as data, not obstacles to overcome.</p>
+<p>A playbook that ignores boundary signals becomes coercive.</p>
+<hr>
+</section>
+</section>
+<section id="desired-state" class="level1" data-number="10">
+<h1 data-number="10"><span class="header-section-number">10</span> Desired State</h1>
+<p>The desired state is the condition the playbook is trying to reach.</p>
+<p>It answers:</p>
+<pre><code>Where should this interaction move?</code></pre>
+<p>A desired state must be specific enough to guide action.</p>
+<p>A vague desired state says:</p>
+<pre><code>I want things to be better.
+I want them to trust me.
+I want us to be close.
+I want them to agree.
+I want this to work.</code></pre>
+<p>A structured desired state says:</p>
+<pre><code>I want us to understand what went wrong and agree on one concrete change.</code></pre>
+<p>Or:</p>
+<pre><code>I want the other person to have enough evidence that I can keep small commitments.</code></pre>
+<p>Or:</p>
+<pre><code>I want us to identify whether there is mutual interest without pressure or ambiguity.</code></pre>
+<p>Or:</p>
+<pre><code>I want both sides to understand interests, constraints, and possible trade-offs before making a decision.</code></pre>
+<p>The desired state should describe a relational condition, not a fantasy outcome.</p>
+<hr>
+</section>
+<section id="criteria-for-a-good-desired-state" class="level1" data-number="11">
+<h1 data-number="11"><span class="header-section-number">11</span> Criteria for a Good Desired State</h1>
+<p>A good desired state has five qualities.</p>
+<section id="it-is-realistic" class="level2" data-number="11.1">
+<h2 data-number="11.1" class="anchored" data-anchor-id="it-is-realistic"><span class="header-section-number">11.1</span> 1. It Is Realistic</h2>
+<p>The desired state must be possible from the current starting position.</p>
+<p>If the starting position is deep distrust, immediate closeness is unrealistic.<br>
+If the starting position is anger, immediate warmth may be unrealistic.<br>
+If the starting position is no reciprocal interest, romantic escalation is unrealistic.<br>
+If the starting position is weak credibility, strong persuasion is unrealistic.</p>
+<p>A realistic desired state may be modest.</p>
+<pre><code>from hostility to willingness to talk
+from confusion to clarity
+from silence to one honest response
+from distrust to one small verified commitment
+from conflict to defined disagreement</code></pre>
+<p>Small movement is still movement.</p>
+</section>
+<section id="it-is-observable" class="level2" data-number="11.2">
+<h2 data-number="11.2" class="anchored" data-anchor-id="it-is-observable"><span class="header-section-number">11.2</span> 2. It Is Observable</h2>
+<p>The desired state should produce visible signs.</p>
+<p>For example:</p>
+<pre><code>They ask a follow-up question.
+They agree to another conversation.
+They express what hurt them.
+They clarify their concern.
+They make a small commitment.
+They show less defensiveness.
+They reciprocate initiative.</code></pre>
+<p>If there are no observable markers, the playbook cannot be evaluated.</p>
+</section>
+<section id="it-preserves-agency" class="level2" data-number="11.3">
+<h2 data-number="11.3" class="anchored" data-anchor-id="it-preserves-agency"><span class="header-section-number">11.3</span> 3. It Preserves Agency</h2>
+<p>The desired state must leave room for the other person to choose.</p>
+<p>A desired state should not be:</p>
+<pre><code>They must forgive me.
+They must like me.
+They must agree with me.
+They must open up.
+They must choose me.
+They must do what I want.</code></pre>
+<p>A better desired state is:</p>
+<pre><code>They have enough clarity and safety to decide freely.</code></pre>
+<p>Or:</p>
+<pre><code>They understand my position and can accept, reject, or negotiate it.</code></pre>
+<p>Or:</p>
+<pre><code>They can express their boundary without punishment.</code></pre>
+</section>
+<section id="it-fits-the-relationship" class="level2" data-number="11.4">
+<h2 data-number="11.4" class="anchored" data-anchor-id="it-fits-the-relationship"><span class="header-section-number">11.4</span> 4. It Fits the Relationship</h2>
+<p>The desired state must match the type of relationship.</p>
+<p>A workplace relationship may aim for clarity and cooperation, not emotional intimacy.<br>
+A friendship may aim for honesty and mutual care, not strategic advantage.<br>
+A romantic possibility may aim for mutuality and consent, not conquest.<br>
+A negotiation may aim for agreement or clean non-agreement, not emotional validation.<br>
+A damaged relationship may aim first for accountability, not closeness.</p>
+<p>A mismatched desired state creates pressure and confusion.</p>
+</section>
+<section id="it-includes-a-stop-condition" class="level2" data-number="11.5">
+<h2 data-number="11.5" class="anchored" data-anchor-id="it-includes-a-stop-condition"><span class="header-section-number">11.5</span> 5. It Includes a Stop Condition</h2>
+<p>A desired state must include recognition of when to stop.</p>
+<p>For example:</p>
+<pre><code>If they do not want repair, the desired state becomes respectful distance.</code></pre>
+<p>Or:</p>
+<pre><code>If there is no reciprocal interest, the desired state becomes clean acceptance and no pressure.</code></pre>
+<p>Or:</p>
+<pre><code>If agreement is impossible, the desired state becomes clear non-agreement without unnecessary damage.</code></pre>
+<p>A mature playbook does not only define success.</p>
+<p>It defines acceptable non-success.</p>
+<hr>
+</section>
+</section>
+<section id="the-gap-between-starting-position-and-desired-state" class="level1" data-number="12">
+<h1 data-number="12"><span class="header-section-number">12</span> The Gap Between Starting Position and Desired State</h1>
+<p>A playbook exists because there is a gap.</p>
+<pre><code>Starting Position
+→ Gap
+→ Desired State</code></pre>
+<p>The gap defines the work.</p>
+<p>If the starting position is distrust and the desired state is basic trust, the gap is evidence.</p>
+<p>If the starting position is misunderstanding and the desired state is clarity, the gap is shared meaning.</p>
+<p>If the starting position is rupture and the desired state is repair, the gap is acknowledgment, responsibility, and changed behavior.</p>
+<p>If the starting position is weak position and the desired state is credibility, the gap is value demonstration.</p>
+<p>If the starting position is attention and the desired state is attraction, the gap is curiosity, rhythm, mutuality, and safety.</p>
+<p>If the starting position is conflict and the desired state is agreement, the gap is interest discovery and trade-off design.</p>
+<p>The sequence must be designed around the gap.</p>
+<p>A common mistake is to jump directly to the desired state.</p>
+<p>For example:</p>
+<pre><code>distrust → demand trust
+rupture → request forgiveness
+conflict → push agreement
+attention → force intimacy
+weak credibility → demand belief
+uncertainty → demand commitment</code></pre>
+<p>These jumps usually fail because they skip the necessary intermediate states.</p>
+<p>A playbook must respect transition.</p>
+<hr>
+</section>
+<section id="intermediate-states" class="level1" data-number="13">
+<h1 data-number="13"><span class="header-section-number">13</span> Intermediate States</h1>
+<p>Most relational movement requires intermediate states.</p>
+<p>For example, trust-building may move through:</p>
+<pre><code>uncertainty
+→ low-risk contact
+→ small reliability
+→ repeated consistency
+→ cautious openness
+→ stronger trust</code></pre>
+<p>Repair may move through:</p>
+<pre><code>rupture
+→ acknowledgment
+→ emotional validation
+→ responsibility
+→ concrete change
+→ time-tested consistency
+→ possible renewed trust</code></pre>
+<p>Attraction may move through:</p>
+<pre><code>attention
+→ curiosity
+→ comfort
+→ rhythm
+→ mutual investment
+→ voluntary approach</code></pre>
+<p>Negotiation may move through:</p>
+<pre><code>conflict
+→ issue definition
+→ interest discovery
+→ option creation
+→ trade-off evaluation
+→ agreement or clean exit</code></pre>
+<p>Intermediate states prevent premature escalation.</p>
+<p>They also make feedback easier to read.</p>
+<p>Instead of asking:</p>
+<pre><code>Did I achieve the final goal?</code></pre>
+<p>we ask:</p>
+<pre><code>Did the interaction move to the next appropriate state?</code></pre>
+<p>This makes playbook design more realistic.</p>
+<hr>
+</section>
+<section id="wrong-goal-wrong-sequence" class="level1" data-number="14">
+<h1 data-number="14"><span class="header-section-number">14</span> Wrong Goal, Wrong Sequence</h1>
+<p>A wrong goal produces a wrong sequence.</p>
+<p>If the real need is repair but the chosen goal is persuasion, the sequence may feel evasive.</p>
+<pre><code>They are hurt.
+I try to convince them I had good intentions.
+Result: they feel even less acknowledged.</code></pre>
+<p>If the real need is trust-building but the chosen goal is closeness, the sequence may feel invasive.</p>
+<pre><code>They are uncertain.
+I disclose too much too quickly.
+Result: they feel pressure instead of safety.</code></pre>
+<p>If the real need is clarification but the chosen goal is victory, the sequence may become conflict.</p>
+<pre><code>We misunderstand each other.
+I argue to prove I am right.
+Result: confusion becomes defensiveness.</code></pre>
+<p>If the real need is boundary respect but the chosen goal is attraction, the sequence may become coercive.</p>
+<pre><code>They show hesitation.
+I increase intensity to create tension.
+Result: they feel unsafe.</code></pre>
+<p>If the real need is alliance-building but the chosen goal is advantage, the sequence may destroy long-term cooperation.</p>
+<pre><code>We could coordinate.
+I try to maximize my short-term leverage.
+Result: trust collapses.</code></pre>
+<p>The first responsibility of playbook design is therefore diagnostic:</p>
+<pre><code>Name the correct movement.</code></pre>
+<hr>
+</section>
+<section id="goal-legitimacy" class="level1" data-number="15">
+<h1 data-number="15"><span class="header-section-number">15</span> Goal Legitimacy</h1>
+<p>Not every goal is legitimate.</p>
+<p>A goal becomes unethical when it requires:</p>
+<pre><code>deception
+coercion
+pressure
+dependency creation
+fear exploitation
+shame exploitation
+boundary violation
+false intimacy
+strategic confusion
+removal of meaningful choice</code></pre>
+<p>Examples of illegitimate goals:</p>
+<pre><code>Make them feel guilty so they cannot refuse.
+Create jealousy to increase attachment.
+Withhold affection to punish them into compliance.
+Use vulnerability to force emotional responsibility.
+Exploit insecurity to increase dependence.
+Confuse them so they accept my frame.
+Make them agree before they understand the cost.</code></pre>
+<p>A legitimate goal preserves agency.</p>
+<p>Examples of legitimate goals:</p>
+<pre><code>Clarify whether there is mutual interest.
+Rebuild trust through evidence.
+Understand the other person’s concern.
+Make my position clear without forcing agreement.
+Negotiate a fair trade-off.
+Repair harm I caused.
+Set a boundary without unnecessary damage.
+Invite cooperation while allowing refusal.</code></pre>
+<p>The ethical test is:</p>
+<pre><code>Can the other person understand the goal and still remain free?</code></pre>
+<p>If the goal must be hidden because it would be unacceptable if known, the playbook is already morally unstable.</p>
+<hr>
+</section>
+<section id="diagnostic-questions-before-designing-a-playbook" class="level1" data-number="16">
+<h1 data-number="16"><span class="header-section-number">16</span> Diagnostic Questions Before Designing a Playbook</h1>
+<p>Before designing a sequence, ask:</p>
+<pre><code>1. What is happening now?
+2. What do I want to move?
+3. What does the other person likely want, fear, or protect?
+4. What is the current trust level?
+5. What is the emotional tone?
+6. What history is active?
+7. What power difference exists?
+8. What desired state is realistic?
+9. What desired state is ethical?
+10. What intermediate state must come first?
+11. What boundary must not be crossed?
+12. What would count as feedback to continue, slow down, repair, or stop?</code></pre>
+<p>These questions transform interaction from impulse into design.</p>
+<p>They slow the mind down enough to see the relational field.</p>
+<hr>
+</section>
+<section id="example-defining-a-trust-building-playbook" class="level1" data-number="17">
+<h1 data-number="17"><span class="header-section-number">17</span> Example: Defining a Trust-Building Playbook</h1>
+<p>A weak design says:</p>
+<pre><code>Goal:
+Make them trust me.</code></pre>
+<p>This is poor because it treats trust as something to extract.</p>
+<p>A stronger design says:</p>
+<pre><code>Starting Position:
+The other person is uncertain because I have not yet shown consistency.
+
+Goal:
+Create evidence of reliability.
+
+Desired State:
+The other person has observed several small, fulfilled commitments and can decide whether to trust me more.</code></pre>
+<p>This design is better because it does not demand trust. It produces conditions under which trust may become reasonable.</p>
+<p>The gap is:</p>
+<pre><code>no evidence
+→ small evidence
+→ repeated evidence
+→ possible trust</code></pre>
+<p>The sequence should therefore emphasize:</p>
+<pre><code>small promises
+clear communication
+follow-through
+no overclaiming
+patience
+respect for distance</code></pre>
+<hr>
+</section>
+<section id="example-defining-a-repair-playbook" class="level1" data-number="18">
+<h1 data-number="18"><span class="header-section-number">18</span> Example: Defining a Repair Playbook</h1>
+<p>A weak design says:</p>
+<pre><code>Goal:
+Get them to forgive me.</code></pre>
+<p>This is poor because it centers the actor’s desire for relief.</p>
+<p>A stronger design says:</p>
+<pre><code>Starting Position:
+I caused harm, and the other person is hurt, guarded, or angry.
+
+Goal:
+Acknowledge harm and take responsibility.
+
+Desired State:
+The other person feels that the harm has been understood, that I am accountable, and that future behavior can be evaluated through action.</code></pre>
+<p>The gap is:</p>
+<pre><code>harm
+→ acknowledgment
+→ responsibility
+→ concrete change
+→ time
+→ possible restored trust</code></pre>
+<p>The sequence should therefore emphasize:</p>
+<pre><code>naming what happened
+recognizing impact
+avoiding defensiveness
+asking what repair requires
+offering concrete change
+accepting that forgiveness may not come</code></pre>
+<p>The ethical boundary is:</p>
+<pre><code>Do not use apology to demand emotional release from the person harmed.</code></pre>
+<hr>
+</section>
+<section id="example-defining-an-attraction-playbook" class="level1" data-number="19">
+<h1 data-number="19"><span class="header-section-number">19</span> Example: Defining an Attraction Playbook</h1>
+<p>A weak design says:</p>
+<pre><code>Goal:
+Make them attracted to me.</code></pre>
+<p>This is poor because it treats attraction as control.</p>
+<p>A stronger design says:</p>
+<pre><code>Starting Position:
+There is some attention or possibility, but mutual interest is not yet clear.
+
+Goal:
+Explore whether curiosity and mutual interest can develop.
+
+Desired State:
+Both people have more clarity about interest, comfort, rhythm, and boundary.</code></pre>
+<p>The gap is:</p>
+<pre><code>attention
+→ curiosity
+→ comfort
+→ reciprocal signal
+→ mutual investment</code></pre>
+<p>The sequence should emphasize:</p>
+<pre><code>light contact
+warmth
+non-neediness
+attentive listening
+playful but respectful signal
+space for reciprocity
+clear respect for hesitation or refusal</code></pre>
+<p>The ethical boundary is:</p>
+<pre><code>Do not use tension, distance, jealousy, or ambiguity to destabilize the other person.</code></pre>
+<p>The exit condition is:</p>
+<pre><code>If interest is not reciprocal, stop escalation and preserve dignity.</code></pre>
+<hr>
+</section>
+<section id="example-defining-a-negotiation-playbook" class="level1" data-number="20">
+<h1 data-number="20"><span class="header-section-number">20</span> Example: Defining a Negotiation Playbook</h1>
+<p>A weak design says:</p>
+<pre><code>Goal:
+Get the best deal for myself.</code></pre>
+<p>This may be strategically understandable, but it is incomplete.</p>
+<p>A stronger design says:</p>
+<pre><code>Starting Position:
+There are conflicting positions, but possibly compatible interests.
+
+Goal:
+Move from positional conflict to interest-based negotiation.
+
+Desired State:
+Both sides understand priorities, constraints, options, trade-offs, and possible agreement conditions.</code></pre>
+<p>The gap is:</p>
+<pre><code>position
+→ interest
+→ option
+→ trade-off
+→ agreement or clean non-agreement</code></pre>
+<p>The sequence should emphasize:</p>
+<pre><code>issue definition
+interest discovery
+constraint clarification
+option generation
+concession logic
+agreement terms
+exit conditions</code></pre>
+<p>The ethical boundary is:</p>
+<pre><code>Do not hide material information that would make consent invalid.</code></pre>
+<hr>
+</section>
+<section id="desired-state-versus-outcome" class="level1" data-number="21">
+<h1 data-number="21"><span class="header-section-number">21</span> Desired State Versus Outcome</h1>
+<p>The desired state is not always the same as the outcome we prefer.</p>
+<p>Preferred outcome:</p>
+<pre><code>They agree.
+They forgive.
+They choose me.
+They trust me.
+They cooperate.</code></pre>
+<p>Desired relational state:</p>
+<pre><code>The issue is clearer.
+The harm is acknowledged.
+The boundary is respected.
+The choice is informed.
+The next step is mutual.
+The disagreement is clean.
+The relationship is less confused.</code></pre>
+<p>This distinction protects the playbook from becoming coercive.</p>
+<p>A mature playbook can succeed even when the preferred outcome does not happen.</p>
+<p>For example:</p>
+<pre><code>The person does not forgive, but the apology is responsible.
+The person does not agree, but the negotiation clarifies the disagreement.
+The person does not reciprocate interest, but the boundary is respected.
+The person does not trust yet, but small consistency has begun.
+The alliance does not form, but the interests are understood.</code></pre>
+<p>In human interaction, clean non-success is often better than forced success.</p>
+<hr>
+</section>
+<section id="the-starting-position-may-change-during-the-playbook" class="level1" data-number="22">
+<h1 data-number="22"><span class="header-section-number">22</span> The Starting Position May Change During the Playbook</h1>
+<p>Starting position is not fixed.</p>
+<p>Once interaction begins, new information appears.</p>
+<p>The other person may reveal more openness than expected.<br>
+They may show more resistance than expected.<br>
+They may clarify a boundary.<br>
+They may disclose past harm.<br>
+They may respond warmly.<br>
+They may withdraw.<br>
+They may reinterpret the situation.<br>
+They may change the goal entirely.</p>
+<p>Therefore, the starting position must be updated.</p>
+<p>The playbook should include a diagnostic loop:</p>
+<pre><code>Initial starting position
+→ action
+→ feedback
+→ updated starting position
+→ adjusted sequence</code></pre>
+<p>For example:</p>
+<pre><code>I thought the issue was misunderstanding.
+Feedback reveals it is actually hurt.
+The playbook must shift from clarification to repair.</code></pre>
+<p>Or:</p>
+<pre><code>I thought there was mutual attraction.
+Feedback reveals only politeness.
+The playbook must shift from escalation to respectful distance.</code></pre>
+<p>Or:</p>
+<pre><code>I thought negotiation was possible.
+Feedback reveals non-negotiable constraint.
+The playbook must shift from agreement-seeking to clean exit.</code></pre>
+<p>A playbook that cannot update its diagnosis becomes dangerous.</p>
+<hr>
+</section>
+<section id="the-first-movement-should-be-proportional" class="level1" data-number="23">
+<h1 data-number="23"><span class="header-section-number">23</span> The First Movement Should Be Proportional</h1>
+<p>The first move should match the starting position.</p>
+<p>If trust is low, begin small.<br>
+If tension is high, reduce threat.<br>
+If confusion is high, clarify.<br>
+If harm is active, acknowledge.<br>
+If interest is uncertain, test lightly.<br>
+If power asymmetry is strong, protect the weaker party’s freedom.<br>
+If stakes are high, slow down.</p>
+<p>The principle is:</p>
+<pre><code>The first move should be proportional to the current state of the field.</code></pre>
+<p>Not every relationship can carry direct intensity.</p>
+<p>Not every conflict can carry immediate resolution.</p>
+<p>Not every attraction can carry escalation.</p>
+<p>Not every negotiation can carry hard bargaining.</p>
+<p>Not every repair can carry emotional closeness.</p>
+<p>Proportionality prevents overreach.</p>
+<hr>
+</section>
+<section id="the-design-formula" class="level1" data-number="24">
+<h1 data-number="24"><span class="header-section-number">24</span> The Design Formula</h1>
+<p>A practical formula for this chapter is:</p>
+<pre><code>Because the current relationship is in state A,
+and because the legitimate goal is movement M,
+the desired state should be state B,
+therefore the first sequence should move only from A to the next reachable intermediate state.</code></pre>
+<p>For example:</p>
+<pre><code>Because the current relationship is in low trust,
+and because the legitimate goal is trust-building,
+the desired state is basic reliability,
+therefore the first sequence should move only from uncertainty to small verified consistency.</code></pre>
+<p>Or:</p>
+<pre><code>Because the current relationship is in rupture,
+and because the legitimate goal is repair,
+the desired state is acknowledged harm and possible rebuilding,
+therefore the first sequence should move only from defensiveness to responsibility and impact recognition.</code></pre>
+<p>Or:</p>
+<pre><code>Because the current relationship is in mild mutual attention,
+and because the legitimate goal is exploring attraction,
+the desired state is clearer mutual interest,
+therefore the first sequence should move only from attention to curiosity and reciprocal signal.</code></pre>
+<p>This formula protects against premature movement.</p>
+<hr>
+</section>
+<section id="common-errors" class="level1" data-number="25">
+<h1 data-number="25"><span class="header-section-number">25</span> Common Errors</h1>
+<section id="error-1-acting-before-diagnosing" class="level2" data-number="25.1">
+<h2 data-number="25.1" class="anchored" data-anchor-id="error-1-acting-before-diagnosing"><span class="header-section-number">25.1</span> Error 1: Acting Before Diagnosing</h2>
+<p>The person acts quickly to reduce discomfort.</p>
+<pre><code>They text too much.
+They explain too soon.
+They apologize vaguely.
+They push agreement.
+They demand clarity.</code></pre>
+<p>The result is often more confusion.</p>
+</section>
+<section id="error-2-choosing-a-desired-state-that-is-too-far-away" class="level2" data-number="25.2">
+<h2 data-number="25.2" class="anchored" data-anchor-id="error-2-choosing-a-desired-state-that-is-too-far-away"><span class="header-section-number">25.2</span> Error 2: Choosing a Desired State That Is Too Far Away</h2>
+<p>The person tries to jump stages.</p>
+<pre><code>from distrust to closeness
+from conflict to agreement
+from attention to intimacy
+from rupture to forgiveness</code></pre>
+<p>The field cannot support the leap.</p>
+</section>
+<section id="error-3-ignoring-the-other-persons-desired-state" class="level2" data-number="25.3">
+<h2 data-number="25.3" class="anchored" data-anchor-id="error-3-ignoring-the-other-persons-desired-state"><span class="header-section-number">25.3</span> Error 3: Ignoring the Other Person’s Desired State</h2>
+<p>The person defines success only from their own side.</p>
+<pre><code>I want closeness.
+I want agreement.
+I want response.
+I want forgiveness.</code></pre>
+<p>But the other person may want space, clarity, safety, fairness, or distance.</p>
+</section>
+<section id="error-4-misreading-politeness-as-openness" class="level2" data-number="25.4">
+<h2 data-number="25.4" class="anchored" data-anchor-id="error-4-misreading-politeness-as-openness"><span class="header-section-number">25.4</span> Error 4: Misreading Politeness as Openness</h2>
+<p>Politeness is not always warmth.<br>
+Warmth is not always trust.<br>
+Attention is not always attraction.<br>
+Agreement is not always commitment.<br>
+Silence is not always consent.</p>
+<p>A playbook must distinguish weak signals from strong signals.</p>
+</section>
+<section id="error-5-treating-resistance-as-an-obstacle-instead-of-information" class="level2" data-number="25.5">
+<h2 data-number="25.5" class="anchored" data-anchor-id="error-5-treating-resistance-as-an-obstacle-instead-of-information"><span class="header-section-number">25.5</span> Error 5: Treating Resistance as an Obstacle Instead of Information</h2>
+<p>Resistance may reveal:</p>
+<pre><code>fear
+boundary
+misunderstanding
+lack of trust
+different priority
+past injury
+bad timing
+lack of interest</code></pre>
+<p>Resistance should first be read, not overcome.</p>
+</section>
+<section id="error-6-confusing-preferred-outcome-with-ethical-desired-state" class="level2" data-number="25.6">
+<h2 data-number="25.6" class="anchored" data-anchor-id="error-6-confusing-preferred-outcome-with-ethical-desired-state"><span class="header-section-number">25.6</span> Error 6: Confusing Preferred Outcome With Ethical Desired State</h2>
+<p>The person wants the outcome so much that they distort the process.</p>
+<p>This is where playbooks become manipulation.</p>
+<hr>
+</section>
+</section>
+<section id="a-minimal-playbook-design-sheet" class="level1" data-number="26">
+<h1 data-number="26"><span class="header-section-number">26</span> A Minimal Playbook Design Sheet</h1>
+<p>Before designing any sequence, write:</p>
+<pre><code>1. Situation:
+What is happening?
+
+2. Starting Position:
+Where is the relationship now?
+
+3. My Impulse:
+What do I emotionally want to do?
+
+4. Legitimate Goal:
+What movement is appropriate and ethical?
+
+5. Desired State:
+What should become different?
+
+6. Intermediate State:
+What is the next reachable state?
+
+7. Boundary:
+What must not be crossed?
+
+8. Feedback Markers:
+What signs show continue, slow down, repair, or stop?
+
+9. Exit Condition:
+When should this playbook end?</code></pre>
+<p>This design sheet forces discipline.</p>
+<p>It prevents the playbook from being driven only by desire.</p>
+<hr>
+</section>
+<section id="chapter-summary" class="level1" data-number="27">
+<h1 data-number="27"><span class="header-section-number">27</span> Chapter Summary</h1>
+<p>This chapter introduced the first design coordinates of interaction playbooks:</p>
+<pre><code>Goal
+Starting Position
+Desired State</code></pre>
+<p>The central claims are:</p>
+<pre><code>1. A playbook cannot begin with action; it must begin with orientation.
+
+2. A goal is not an impulse. It is a legitimate relational movement.
+
+3. The starting position defines the current trust, tone, distance, history, power, stakes, attention, and boundary conditions.
+
+4. The desired state defines the relational condition the playbook is trying to support.
+
+5. The gap between starting position and desired state determines the sequence.
+
+6. Most movements require intermediate states.
+
+7. A desired state must be realistic, observable, agency-preserving, relationship-fit, and bounded by a stop condition.
+
+8. Wrong goals produce wrong sequences.
+
+9. Ethical playbooks preserve the other person’s agency, dignity, and right to refuse.
+
+10. The starting position must be updated as feedback appears.</code></pre>
+<p>The core model of this chapter is:</p>
+<pre><code>Diagnose the starting position.
+Clarify the legitimate goal.
+Define the desired state.
+Identify the gap.
+Move only to the next reachable state.
+Read feedback.
+Adjust or stop.</code></pre>
+<p>The next chapter turns from orientation to motion.</p>
+<p>Once we know where the relationship is and where it may responsibly move, we must design the sequence itself:</p>
+<pre><code>stages
+signals
+feedback
+adjustment</code></pre>
+<p>This is where a playbook becomes alive.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./cp1.html" class="pagination-link" aria-label="What Is an Interaction Playbook?">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">What Is an Interaction Playbook?</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./cp3.html" class="pagination-link" aria-label="Sequence, Feedback, and Adjustment">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Sequence, Feedback, and Adjustment</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

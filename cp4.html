@@ -1,0 +1,2103 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5&nbsp; Counterpart Modeling – Interaction Strategy and Playbooks</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./cp5.html" rel="next">
+<link href="./p2.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p2.html">Part II — Playbook Design</a></li><li class="breadcrumb-item"><a href="./cp4.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Counterpart Modeling</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Interaction Strategy and Playbooks</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Preface</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part I — From Action to Sequence</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">What Is an Interaction Playbook?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Goal, Starting Position, and Desired State</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Sequence, Feedback, and Adjustment</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part II — Playbook Design</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp4.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Counterpart Modeling</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Mechanics Selection</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Ethical Boundary and Exit Condition</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part IV — Position and Influence Playbooks</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Trust-Building Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Relationship-Deepening Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Relationship-Repair Playbook</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Position and Influence Playbooks</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Reputation-Building Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Advantage-Building Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Persuasion Playbook</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part V — Attraction and Emotional Movement Playbooks</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Attraction Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Distance and Tension Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Seducer Archetype as Playbook</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Part VI — Strategic Playbook Intelligence</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Negotiation Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Alliance-Building Playbook</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cp18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Playbook Review and Iteration</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="1">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#why-counterpart-modeling-matters" id="toc-why-counterpart-modeling-matters" class="nav-link active" data-scroll-target="#why-counterpart-modeling-matters"><span class="header-section-number">6</span> Why Counterpart Modeling Matters</a></li>
+  <li><a href="#the-basic-model" id="toc-the-basic-model" class="nav-link" data-scroll-target="#the-basic-model"><span class="header-section-number">7</span> The Basic Model</a></li>
+  <li><a href="#counterpart-is-not-target" id="toc-counterpart-is-not-target" class="nav-link" data-scroll-target="#counterpart-is-not-target"><span class="header-section-number">8</span> Counterpart Is Not Target</a></li>
+  <li><a href="#projection-versus-modeling" id="toc-projection-versus-modeling" class="nav-link" data-scroll-target="#projection-versus-modeling"><span class="header-section-number">9</span> Projection Versus Modeling</a></li>
+  <li><a href="#evidence-levels" id="toc-evidence-levels" class="nav-link" data-scroll-target="#evidence-levels"><span class="header-section-number">10</span> Evidence Levels</a>
+  <ul class="collapse">
+  <li><a href="#observed-evidence" id="toc-observed-evidence" class="nav-link" data-scroll-target="#observed-evidence"><span class="header-section-number">10.1</span> 1. Observed Evidence</a></li>
+  <li><a href="#repeated-pattern" id="toc-repeated-pattern" class="nav-link" data-scroll-target="#repeated-pattern"><span class="header-section-number">10.2</span> 2. Repeated Pattern</a></li>
+  <li><a href="#contextual-inference" id="toc-contextual-inference" class="nav-link" data-scroll-target="#contextual-inference"><span class="header-section-number">10.3</span> 3. Contextual Inference</a></li>
+  <li><a href="#unverified-hypothesis" id="toc-unverified-hypothesis" class="nav-link" data-scroll-target="#unverified-hypothesis"><span class="header-section-number">10.4</span> 4. Unverified Hypothesis</a></li>
+  <li><a href="#projection-or-fantasy" id="toc-projection-or-fantasy" class="nav-link" data-scroll-target="#projection-or-fantasy"><span class="header-section-number">10.5</span> 5. Projection or Fantasy</a></li>
+  </ul></li>
+  <li><a href="#desire" id="toc-desire" class="nav-link" data-scroll-target="#desire"><span class="header-section-number">11</span> Desire</a></li>
+  <li><a href="#desire-is-not-permission" id="toc-desire-is-not-permission" class="nav-link" data-scroll-target="#desire-is-not-permission"><span class="header-section-number">12</span> Desire Is Not Permission</a></li>
+  <li><a href="#fear" id="toc-fear" class="nav-link" data-scroll-target="#fear"><span class="header-section-number">13</span> Fear</a></li>
+  <li><a href="#fear-and-defensive-response" id="toc-fear-and-defensive-response" class="nav-link" data-scroll-target="#fear-and-defensive-response"><span class="header-section-number">14</span> Fear and Defensive Response</a></li>
+  <li><a href="#identity" id="toc-identity" class="nav-link" data-scroll-target="#identity"><span class="header-section-number">15</span> Identity</a></li>
+  <li><a href="#boundary" id="toc-boundary" class="nav-link" data-scroll-target="#boundary"><span class="header-section-number">16</span> Boundary</a></li>
+  <li><a href="#boundary-versus-resistance" id="toc-boundary-versus-resistance" class="nav-link" data-scroll-target="#boundary-versus-resistance"><span class="header-section-number">17</span> Boundary Versus Resistance</a></li>
+  <li><a href="#response-pattern" id="toc-response-pattern" class="nav-link" data-scroll-target="#response-pattern"><span class="header-section-number">18</span> Response Pattern</a></li>
+  <li><a href="#the-counterpart-model-sheet" id="toc-the-counterpart-model-sheet" class="nav-link" data-scroll-target="#the-counterpart-model-sheet"><span class="header-section-number">19</span> The Counterpart Model Sheet</a></li>
+  <li><a href="#designing-around-desire" id="toc-designing-around-desire" class="nav-link" data-scroll-target="#designing-around-desire"><span class="header-section-number">20</span> Designing Around Desire</a>
+  <ul class="collapse">
+  <li><a href="#trust-building" id="toc-trust-building" class="nav-link" data-scroll-target="#trust-building"><span class="header-section-number">20.1</span> Trust-Building</a></li>
+  <li><a href="#repair" id="toc-repair" class="nav-link" data-scroll-target="#repair"><span class="header-section-number">20.2</span> Repair</a></li>
+  <li><a href="#negotiation" id="toc-negotiation" class="nav-link" data-scroll-target="#negotiation"><span class="header-section-number">20.3</span> Negotiation</a></li>
+  <li><a href="#attraction" id="toc-attraction" class="nav-link" data-scroll-target="#attraction"><span class="header-section-number">20.4</span> Attraction</a></li>
+  <li><a href="#alliance" id="toc-alliance" class="nav-link" data-scroll-target="#alliance"><span class="header-section-number">20.5</span> Alliance</a></li>
+  </ul></li>
+  <li><a href="#designing-around-fear" id="toc-designing-around-fear" class="nav-link" data-scroll-target="#designing-around-fear"><span class="header-section-number">21</span> Designing Around Fear</a>
+  <ul class="collapse">
+  <li><a href="#if-they-fear-pressure" id="toc-if-they-fear-pressure" class="nav-link" data-scroll-target="#if-they-fear-pressure"><span class="header-section-number">21.1</span> If They Fear Pressure</a></li>
+  <li><a href="#if-they-fear-judgment" id="toc-if-they-fear-judgment" class="nav-link" data-scroll-target="#if-they-fear-judgment"><span class="header-section-number">21.2</span> If They Fear Judgment</a></li>
+  <li><a href="#if-they-fear-dependency" id="toc-if-they-fear-dependency" class="nav-link" data-scroll-target="#if-they-fear-dependency"><span class="header-section-number">21.3</span> If They Fear Dependency</a></li>
+  <li><a href="#if-they-fear-hidden-cost" id="toc-if-they-fear-hidden-cost" class="nav-link" data-scroll-target="#if-they-fear-hidden-cost"><span class="header-section-number">21.4</span> If They Fear Hidden Cost</a></li>
+  </ul></li>
+  <li><a href="#designing-around-identity" id="toc-designing-around-identity" class="nav-link" data-scroll-target="#designing-around-identity"><span class="header-section-number">22</span> Designing Around Identity</a>
+  <ul class="collapse">
+  <li><a href="#in-correction" id="toc-in-correction" class="nav-link" data-scroll-target="#in-correction"><span class="header-section-number">22.1</span> In Correction</a></li>
+  <li><a href="#in-negotiation" id="toc-in-negotiation" class="nav-link" data-scroll-target="#in-negotiation"><span class="header-section-number">22.2</span> In Negotiation</a></li>
+  <li><a href="#in-repair" id="toc-in-repair" class="nav-link" data-scroll-target="#in-repair"><span class="header-section-number">22.3</span> In Repair</a></li>
+  <li><a href="#in-attraction" id="toc-in-attraction" class="nav-link" data-scroll-target="#in-attraction"><span class="header-section-number">22.4</span> In Attraction</a></li>
+  </ul></li>
+  <li><a href="#designing-around-boundary" id="toc-designing-around-boundary" class="nav-link" data-scroll-target="#designing-around-boundary"><span class="header-section-number">23</span> Designing Around Boundary</a></li>
+  <li><a href="#counterpart-modeling-in-different-playbooks" id="toc-counterpart-modeling-in-different-playbooks" class="nav-link" data-scroll-target="#counterpart-modeling-in-different-playbooks"><span class="header-section-number">24</span> Counterpart Modeling in Different Playbooks</a>
+  <ul class="collapse">
+  <li><a href="#trust-building-playbook" id="toc-trust-building-playbook" class="nav-link" data-scroll-target="#trust-building-playbook"><span class="header-section-number">24.1</span> Trust-Building Playbook</a></li>
+  <li><a href="#relationship-repair-playbook" id="toc-relationship-repair-playbook" class="nav-link" data-scroll-target="#relationship-repair-playbook"><span class="header-section-number">24.2</span> Relationship-Repair Playbook</a></li>
+  <li><a href="#reputation-building-playbook" id="toc-reputation-building-playbook" class="nav-link" data-scroll-target="#reputation-building-playbook"><span class="header-section-number">24.3</span> Reputation-Building Playbook</a></li>
+  <li><a href="#persuasion-playbook" id="toc-persuasion-playbook" class="nav-link" data-scroll-target="#persuasion-playbook"><span class="header-section-number">24.4</span> Persuasion Playbook</a></li>
+  <li><a href="#attraction-playbook" id="toc-attraction-playbook" class="nav-link" data-scroll-target="#attraction-playbook"><span class="header-section-number">24.5</span> Attraction Playbook</a></li>
+  <li><a href="#negotiation-playbook" id="toc-negotiation-playbook" class="nav-link" data-scroll-target="#negotiation-playbook"><span class="header-section-number">24.6</span> Negotiation Playbook</a></li>
+  <li><a href="#alliance-building-playbook" id="toc-alliance-building-playbook" class="nav-link" data-scroll-target="#alliance-building-playbook"><span class="header-section-number">24.7</span> Alliance-Building Playbook</a></li>
+  </ul></li>
+  <li><a href="#the-danger-of-overmodeling" id="toc-the-danger-of-overmodeling" class="nav-link" data-scroll-target="#the-danger-of-overmodeling"><span class="header-section-number">25</span> The Danger of Overmodeling</a></li>
+  <li><a href="#the-danger-of-cold-modeling" id="toc-the-danger-of-cold-modeling" class="nav-link" data-scroll-target="#the-danger-of-cold-modeling"><span class="header-section-number">26</span> The Danger of Cold Modeling</a></li>
+  <li><a href="#the-counterpart-model-must-be-revisable" id="toc-the-counterpart-model-must-be-revisable" class="nav-link" data-scroll-target="#the-counterpart-model-must-be-revisable"><span class="header-section-number">27</span> The Counterpart Model Must Be Revisable</a></li>
+  <li><a href="#counterpart-modeling-and-self-modeling" id="toc-counterpart-modeling-and-self-modeling" class="nav-link" data-scroll-target="#counterpart-modeling-and-self-modeling"><span class="header-section-number">28</span> Counterpart Modeling and Self-Modeling</a></li>
+  <li><a href="#practical-method-building-the-model" id="toc-practical-method-building-the-model" class="nav-link" data-scroll-target="#practical-method-building-the-model"><span class="header-section-number">29</span> Practical Method: Building the Model</a>
+  <ul class="collapse">
+  <li><a href="#step-1-collect-evidence" id="toc-step-1-collect-evidence" class="nav-link" data-scroll-target="#step-1-collect-evidence"><span class="header-section-number">29.1</span> Step 1 — Collect Evidence</a></li>
+  <li><a href="#step-2-separate-inference-from-fact" id="toc-step-2-separate-inference-from-fact" class="nav-link" data-scroll-target="#step-2-separate-inference-from-fact"><span class="header-section-number">29.2</span> Step 2 — Separate Inference From Fact</a></li>
+  <li><a href="#step-3-identify-desire" id="toc-step-3-identify-desire" class="nav-link" data-scroll-target="#step-3-identify-desire"><span class="header-section-number">29.3</span> Step 3 — Identify Desire</a></li>
+  <li><a href="#step-4-identify-fear" id="toc-step-4-identify-fear" class="nav-link" data-scroll-target="#step-4-identify-fear"><span class="header-section-number">29.4</span> Step 4 — Identify Fear</a></li>
+  <li><a href="#step-5-identify-identity" id="toc-step-5-identify-identity" class="nav-link" data-scroll-target="#step-5-identify-identity"><span class="header-section-number">29.5</span> Step 5 — Identify Identity</a></li>
+  <li><a href="#step-6-identify-boundary" id="toc-step-6-identify-boundary" class="nav-link" data-scroll-target="#step-6-identify-boundary"><span class="header-section-number">29.6</span> Step 6 — Identify Boundary</a></li>
+  <li><a href="#step-7-predict-signal-interpretation" id="toc-step-7-predict-signal-interpretation" class="nav-link" data-scroll-target="#step-7-predict-signal-interpretation"><span class="header-section-number">29.7</span> Step 7 — Predict Signal Interpretation</a></li>
+  <li><a href="#step-8-choose-first-low-risk-move" id="toc-step-8-choose-first-low-risk-move" class="nav-link" data-scroll-target="#step-8-choose-first-low-risk-move"><span class="header-section-number">29.8</span> Step 8 — Choose First Low-Risk Move</a></li>
+  <li><a href="#step-9-read-feedback" id="toc-step-9-read-feedback" class="nav-link" data-scroll-target="#step-9-read-feedback"><span class="header-section-number">29.9</span> Step 9 — Read Feedback</a></li>
+  <li><a href="#step-10-adjust-or-stop" id="toc-step-10-adjust-or-stop" class="nav-link" data-scroll-target="#step-10-adjust-or-stop"><span class="header-section-number">29.10</span> Step 10 — Adjust or Stop</a></li>
+  </ul></li>
+  <li><a href="#example-counterpart-model-for-repair" id="toc-example-counterpart-model-for-repair" class="nav-link" data-scroll-target="#example-counterpart-model-for-repair"><span class="header-section-number">30</span> Example: Counterpart Model for Repair</a></li>
+  <li><a href="#example-counterpart-model-for-persuasion" id="toc-example-counterpart-model-for-persuasion" class="nav-link" data-scroll-target="#example-counterpart-model-for-persuasion"><span class="header-section-number">31</span> Example: Counterpart Model for Persuasion</a></li>
+  <li><a href="#example-counterpart-model-for-attraction" id="toc-example-counterpart-model-for-attraction" class="nav-link" data-scroll-target="#example-counterpart-model-for-attraction"><span class="header-section-number">32</span> Example: Counterpart Model for Attraction</a></li>
+  <li><a href="#example-counterpart-model-for-negotiation" id="toc-example-counterpart-model-for-negotiation" class="nav-link" data-scroll-target="#example-counterpart-model-for-negotiation"><span class="header-section-number">33</span> Example: Counterpart Model for Negotiation</a></li>
+  <li><a href="#common-errors-in-counterpart-modeling" id="toc-common-errors-in-counterpart-modeling" class="nav-link" data-scroll-target="#common-errors-in-counterpart-modeling"><span class="header-section-number">34</span> Common Errors in Counterpart Modeling</a>
+  <ul class="collapse">
+  <li><a href="#error-1-modeling-from-desire" id="toc-error-1-modeling-from-desire" class="nav-link" data-scroll-target="#error-1-modeling-from-desire"><span class="header-section-number">34.1</span> Error 1: Modeling From Desire</a></li>
+  <li><a href="#error-2-modeling-from-fear" id="toc-error-2-modeling-from-fear" class="nav-link" data-scroll-target="#error-2-modeling-from-fear"><span class="header-section-number">34.2</span> Error 2: Modeling From Fear</a></li>
+  <li><a href="#error-3-ignoring-explicit-statements" id="toc-error-3-ignoring-explicit-statements" class="nav-link" data-scroll-target="#error-3-ignoring-explicit-statements"><span class="header-section-number">34.3</span> Error 3: Ignoring Explicit Statements</a></li>
+  <li><a href="#error-4-overpsychologizing" id="toc-error-4-overpsychologizing" class="nav-link" data-scroll-target="#error-4-overpsychologizing"><span class="header-section-number">34.4</span> Error 4: Overpsychologizing</a></li>
+  <li><a href="#error-5-ignoring-power" id="toc-error-5-ignoring-power" class="nav-link" data-scroll-target="#error-5-ignoring-power"><span class="header-section-number">34.5</span> Error 5: Ignoring Power</a></li>
+  <li><a href="#error-6-treating-vulnerability-as-leverage" id="toc-error-6-treating-vulnerability-as-leverage" class="nav-link" data-scroll-target="#error-6-treating-vulnerability-as-leverage"><span class="header-section-number">34.6</span> Error 6: Treating Vulnerability as Leverage</a></li>
+  <li><a href="#error-7-freezing-the-model" id="toc-error-7-freezing-the-model" class="nav-link" data-scroll-target="#error-7-freezing-the-model"><span class="header-section-number">34.7</span> Error 7: Freezing the Model</a></li>
+  </ul></li>
+  <li><a href="#ethical-use-of-counterpart-models" id="toc-ethical-use-of-counterpart-models" class="nav-link" data-scroll-target="#ethical-use-of-counterpart-models"><span class="header-section-number">35</span> Ethical Use of Counterpart Models</a></li>
+  <li><a href="#chapter-summary" id="toc-chapter-summary" class="nav-link" data-scroll-target="#chapter-summary"><span class="header-section-number">36</span> Chapter Summary</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p2.html">Part II — Playbook Design</a></li><li class="breadcrumb-item"><a href="./cp4.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Counterpart Modeling</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Counterpart Modeling</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>A playbook is never designed in empty space.</p>
+<p>It is designed for a specific interaction, with a specific person, in a specific field.</p>
+<p>This means that a playbook cannot be built only from the actor’s goal. It must be built around the counterpart: the other person who receives the signals, interprets the actions, accepts or refuses the movement, and brings their own desire, fear, identity, history, and boundary into the field.</p>
+<p>A playbook that ignores the counterpart becomes self-centered.</p>
+<p>It asks only:</p>
+<pre><code>What do I want?
+How do I move them?
+How do I get the result?</code></pre>
+<p>A responsible playbook asks:</p>
+<pre><code>Who is this person in this situation?
+What matters to them?
+What do they want?
+What do they fear?
+What identity are they protecting?
+What would feel respectful?
+What would feel unsafe?
+What boundary must not be crossed?</code></pre>
+<p>Counterpart modeling is the discipline of designing interaction from the other person’s reality, not only from our own intention.</p>
+<hr>
+<section id="why-counterpart-modeling-matters" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Why Counterpart Modeling Matters</h1>
+<p>Human interaction fails when one side acts from a model that does not match the other person’s reality.</p>
+<p>A person may intend warmth, but the counterpart receives pressure.<br>
+A person may intend honesty, but the counterpart receives attack.<br>
+A person may intend repair, but the counterpart receives self-protection.<br>
+A person may intend attraction, but the counterpart receives instability.<br>
+A person may intend persuasion, but the counterpart receives manipulation.<br>
+A person may intend leadership, but the counterpart receives domination.</p>
+<p>The gap between intended signal and received signal is often caused by poor counterpart modeling.</p>
+<p>The actor asks:</p>
+<pre><code>What do I mean by this?</code></pre>
+<p>But the counterpart experiences:</p>
+<pre><code>What does this mean to me, given my desire, fear, identity, history, and boundary?</code></pre>
+<p>A playbook must therefore predict not only what action will be taken, but how that action is likely to be interpreted.</p>
+<p>The same move can have different meanings for different people.</p>
+<pre><code>A direct question may feel respectful to one person and intrusive to another.
+
+A long explanation may feel sincere to one person and defensive to another.
+
+Fast responsiveness may feel caring to one person and needy to another.
+
+Distance may feel mature to one person and cold to another.
+
+Emotional disclosure may feel intimate to one person and burdensome to another.</code></pre>
+<p>Counterpart modeling helps prevent the sequence from being designed for an imaginary person.</p>
+<hr>
+</section>
+<section id="the-basic-model" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> The Basic Model</h1>
+<p>A counterpart model contains five core dimensions:</p>
+<pre><code>1. Desire
+What does the other person want or move toward?
+
+2. Fear
+What does the other person avoid, resist, or protect against?
+
+3. Identity
+What self-image, role, value, or dignity are they trying to preserve?
+
+4. Boundary
+What must not be crossed?
+
+5. Response Pattern
+How do they usually react under pressure, uncertainty, trust, conflict, or attraction?</code></pre>
+<p>These dimensions form the minimum model.</p>
+<p>A stronger model may also include:</p>
+<pre><code>history
+need
+incentive
+risk perception
+trust level
+communication style
+attachment pattern
+status sensitivity
+decision criteria
+social environment
+current emotional state</code></pre>
+<p>But the core remains:</p>
+<pre><code>desire
+fear
+identity
+boundary
+response</code></pre>
+<p>A playbook designed without these dimensions is likely to misfire.</p>
+<hr>
+</section>
+<section id="counterpart-is-not-target" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> Counterpart Is Not Target</h1>
+<p>The word “counterpart” matters.</p>
+<p>The other person is not a target.</p>
+<p>A target is something acted upon.<br>
+A counterpart is someone who participates, interprets, refuses, accepts, responds, and changes the field.</p>
+<p>Target-thinking asks:</p>
+<pre><code>How do I get them to do what I want?</code></pre>
+<p>Counterpart-thinking asks:</p>
+<pre><code>What kind of movement is possible between us, given both sides of the field?</code></pre>
+<p>Target-thinking reduces the person to an obstacle or resource.</p>
+<p>Counterpart-thinking treats the person as an agent.</p>
+<p>This distinction is the ethical foundation of playbook design.</p>
+<p>A playbook should not model the other person in order to bypass their agency. It should model them in order to interact more accurately, respectfully, and effectively.</p>
+<p>Counterpart modeling is not mind-reading.<br>
+It is not manipulation.<br>
+It is not a license to exploit vulnerability.</p>
+<p>It is a disciplined attempt to reduce projection.</p>
+<hr>
+</section>
+<section id="projection-versus-modeling" class="level1" data-number="9">
+<h1 data-number="9"><span class="header-section-number">9</span> Projection Versus Modeling</h1>
+<p>Projection happens when we assume the other person is like us, wants what we want, fears what we fear, or interprets actions as we would interpret them.</p>
+<p>For example:</p>
+<pre><code>I value directness, so I assume they will appreciate directness.
+
+I want closeness, so I assume they want closeness.
+
+I feel ready to repair, so I assume they are ready to repair.
+
+I see silence as calm, so I assume their silence is calm.
+
+I see attention as attraction, so I assume their attention means interest.</code></pre>
+<p>Projection creates false confidence.</p>
+<p>Modeling creates disciplined uncertainty.</p>
+<p>A counterpart model should often say:</p>
+<pre><code>I do not know yet.
+This is only a hypothesis.
+I need feedback.
+I should test lightly.
+I should not escalate from weak evidence.</code></pre>
+<p>Good modeling does not pretend to know everything.</p>
+<p>It separates:</p>
+<pre><code>observed evidence
+reasonable inference
+uncertain hypothesis
+personal fantasy</code></pre>
+<p>This distinction is essential.</p>
+<p>A playbook should be based on evidence, not wishful interpretation.</p>
+<hr>
+</section>
+<section id="evidence-levels" class="level1" data-number="10">
+<h1 data-number="10"><span class="header-section-number">10</span> Evidence Levels</h1>
+<p>Counterpart modeling should classify information by evidence level.</p>
+<section id="observed-evidence" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="observed-evidence"><span class="header-section-number">10.1</span> 1. Observed Evidence</h2>
+<p>Observed evidence is what the person actually did or said.</p>
+<pre><code>They replied quickly.
+They avoided the topic.
+They said they needed space.
+They kept a promise.
+They canceled twice.
+They asked a follow-up question.
+They became defensive when the issue was raised.</code></pre>
+<p>Observed evidence is the strongest foundation.</p>
+</section>
+<section id="repeated-pattern" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="repeated-pattern"><span class="header-section-number">10.2</span> 2. Repeated Pattern</h2>
+<p>A repeated pattern is behavior that appears across situations.</p>
+<pre><code>They often avoid direct conflict.
+They tend to need time before responding.
+They become more open after trust is established.
+They overpromise under pressure.
+They show care through action rather than words.</code></pre>
+<p>Repeated pattern is stronger than one isolated event.</p>
+</section>
+<section id="contextual-inference" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="contextual-inference"><span class="header-section-number">10.3</span> 3. Contextual Inference</h2>
+<p>Contextual inference is a reasonable interpretation based on evidence and situation.</p>
+<pre><code>They may be hesitant because the topic is sensitive.
+They may value autonomy because they resist pressure.
+They may need reassurance because previous inconsistency damaged trust.</code></pre>
+<p>Inference must remain revisable.</p>
+</section>
+<section id="unverified-hypothesis" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="unverified-hypothesis"><span class="header-section-number">10.4</span> 4. Unverified Hypothesis</h2>
+<p>An unverified hypothesis is a possible explanation that needs testing.</p>
+<pre><code>They might be interested.
+They might be afraid of dependency.
+They might see this as unfair.
+They might not trust my intention.</code></pre>
+<p>Hypotheses should guide low-risk tests, not strong action.</p>
+</section>
+<section id="projection-or-fantasy" class="level2" data-number="10.5">
+<h2 data-number="10.5" class="anchored" data-anchor-id="projection-or-fantasy"><span class="header-section-number">10.5</span> 5. Projection or Fantasy</h2>
+<p>Projection is interpretation without adequate evidence.</p>
+<pre><code>They are distant because they secretly care.
+They are angry because they know I am right.
+They are polite because they are attracted.
+They rejected the idea because they are afraid of change.</code></pre>
+<p>Projection should not drive playbook design.</p>
+<p>The rule is:</p>
+<pre><code>The higher the risk of the next move, the stronger the evidence must be.</code></pre>
+<p>Weak evidence can support light testing.<br>
+Only strong evidence can support deeper movement.</p>
+<hr>
+</section>
+</section>
+<section id="desire" class="level1" data-number="11">
+<h1 data-number="11"><span class="header-section-number">11</span> Desire</h1>
+<p>Desire is what the counterpart moves toward.</p>
+<p>It may be emotional, social, practical, strategic, or identity-based.</p>
+<p>The counterpart may desire:</p>
+<pre><code>respect
+safety
+recognition
+freedom
+closeness
+clarity
+fairness
+status
+stability
+excitement
+competence
+belonging
+control
+relief
+opportunity
+understanding</code></pre>
+<p>Desire is not always obvious.</p>
+<p>A person may say they want agreement, but actually want respect.<br>
+A person may say they want space, but actually want safety.<br>
+A person may say they want truth, but actually want acknowledgment.<br>
+A person may say they want efficiency, but actually want control over risk.<br>
+A person may say they want attraction, but actually want validation.</p>
+<p>A playbook must identify the deeper desire beneath the visible statement.</p>
+<p>The question is:</p>
+<pre><code>What positive state is this person trying to move toward?</code></pre>
+<p>For example:</p>
+<pre><code>In repair:
+They may desire acknowledgment, accountability, and evidence of change.
+
+In trust-building:
+They may desire predictability and safety.
+
+In negotiation:
+They may desire fairness, security, upside, or reduced loss.
+
+In attraction:
+They may desire emotional aliveness, safety, curiosity, and voluntary movement.
+
+In alliance-building:
+They may desire shared purpose, reliability, recognition, and mutual protection.</code></pre>
+<p>A playbook works better when it aligns with legitimate desire.</p>
+<p>It fails when it attacks, ignores, or fakes alignment with that desire.</p>
+<hr>
+</section>
+<section id="desire-is-not-permission" class="level1" data-number="12">
+<h1 data-number="12"><span class="header-section-number">12</span> Desire Is Not Permission</h1>
+<p>Understanding desire does not create permission to exploit it.</p>
+<p>If a person desires recognition, that does not justify flattery as manipulation.<br>
+If a person desires safety, that does not justify making them dependent.<br>
+If a person desires closeness, that does not justify using false intimacy.<br>
+If a person desires status, that does not justify baiting vanity.<br>
+If a person desires certainty, that does not justify giving false promises.</p>
+<p>The ethical rule is:</p>
+<pre><code>A counterpart’s desire should guide respectful alignment, not exploitation.</code></pre>
+<p>A legitimate playbook helps the other person move toward a real good, or at least toward clearer choice.</p>
+<p>An illegitimate playbook uses desire to reduce agency.</p>
+<hr>
+</section>
+<section id="fear" class="level1" data-number="13">
+<h1 data-number="13"><span class="header-section-number">13</span> Fear</h1>
+<p>Fear is what the counterpart moves away from.</p>
+<p>Fear may be explicit or hidden.</p>
+<p>The counterpart may fear:</p>
+<pre><code>rejection
+humiliation
+loss of control
+being used
+being trapped
+being misunderstood
+being judged
+being abandoned
+being exposed
+being pressured
+being made responsible for another person’s emotion
+losing status
+making the wrong decision
+repeating past harm</code></pre>
+<p>Fear often explains resistance.</p>
+<p>When someone resists, the surface behavior may look like coldness, anger, avoidance, or skepticism. But beneath it, there may be a protective logic.</p>
+<p>For example:</p>
+<pre><code>They avoid the conversation because they fear conflict.
+
+They reject help because they fear dependency.
+
+They resist apology because they fear being manipulated into forgiving too quickly.
+
+They avoid closeness because they fear being trapped.
+
+They question the proposal because they fear hidden cost.
+
+They reject influence because they fear losing autonomy.</code></pre>
+<p>Counterpart modeling asks:</p>
+<pre><code>What threat does this interaction create for them?</code></pre>
+<p>This question changes the design.</p>
+<p>If the counterpart fears pressure, the playbook must lower pressure.<br>
+If they fear being misunderstood, the playbook must emphasize listening.<br>
+If they fear dependency, the playbook must preserve autonomy.<br>
+If they fear humiliation, the playbook must protect dignity.<br>
+If they fear hidden cost, the playbook must make terms explicit.</p>
+<p>Fear is not always irrational.</p>
+<p>Often fear is a memory of previous damage.</p>
+<hr>
+</section>
+<section id="fear-and-defensive-response" class="level1" data-number="14">
+<h1 data-number="14"><span class="header-section-number">14</span> Fear and Defensive Response</h1>
+<p>Fear usually creates defensive responses.</p>
+<p>Common defensive responses include:</p>
+<pre><code>withdrawal
+silence
+counterattack
+sarcasm
+overexplaining
+people-pleasing
+avoidance
+control
+testing
+suspicion
+emotional shutdown</code></pre>
+<p>A poor playbook treats defense as an obstacle.</p>
+<p>A better playbook asks:</p>
+<pre><code>What is this defense protecting?</code></pre>
+<p>For example:</p>
+<pre><code>Withdrawal may protect against overwhelm.
+
+Counterattack may protect against shame.
+
+Control may protect against uncertainty.
+
+Testing may protect against betrayal.
+
+Sarcasm may protect against vulnerability.
+
+People-pleasing may protect against rejection.
+
+Silence may protect against escalation.</code></pre>
+<p>Understanding defense does not mean accepting harmful behavior.</p>
+<p>It means choosing the right response.</p>
+<p>Sometimes the right response is safety.<br>
+Sometimes it is boundary.<br>
+Sometimes it is clarification.<br>
+Sometimes it is refusal.<br>
+Sometimes it is exit.</p>
+<hr>
+</section>
+<section id="identity" class="level1" data-number="15">
+<h1 data-number="15"><span class="header-section-number">15</span> Identity</h1>
+<p>Identity is the way the counterpart needs to see themselves, and be seen by others, in the interaction.</p>
+<p>People protect identity strongly.</p>
+<p>A person may need to see themselves as:</p>
+<pre><code>competent
+kind
+independent
+rational
+loyal
+strong
+fair
+desirable
+honest
+high-status
+not needy
+not wrong
+not weak
+not controlled
+not replaceable</code></pre>
+<p>Many conflicts are identity conflicts disguised as factual disagreements.</p>
+<p>A person may resist not because the proposal is bad, but because accepting it would make them feel incompetent.<br>
+A person may reject apology not because they want conflict, but because forgiving too quickly would make them feel weak.<br>
+A person may resist attraction not because there is no interest, but because they fear appearing needy or losing self-control.<br>
+A person may reject advice not because it is wrong, but because it threatens their self-image as capable.<br>
+A person may resist negotiation because concession feels like humiliation.</p>
+<p>A playbook must ask:</p>
+<pre><code>What identity is this person trying to preserve?
+What identity would my action threaten?
+What identity would my action affirm?</code></pre>
+<p>Identity-sensitive playbooks reduce unnecessary threat.</p>
+<p>For example:</p>
+<pre><code>Instead of:
+"You handled this badly."
+
+Use:
+"This situation was hard to manage. I think there may be one part we can improve."</code></pre>
+<p>Instead of attacking competence, the second version preserves the person’s ability to engage.</p>
+<p>In negotiation:</p>
+<pre><code>Instead of:
+"You need to concede."
+
+Use:
+"Here is a trade-off that lets both sides protect what matters most."</code></pre>
+<p>In repair:</p>
+<pre><code>Instead of:
+"You are overreacting."
+
+Use:
+"I can see why this affected you strongly. I want to understand the impact."</code></pre>
+<p>Identity protection is not flattery.</p>
+<p>It is the removal of unnecessary humiliation from the sequence.</p>
+<hr>
+</section>
+<section id="boundary" class="level1" data-number="16">
+<h1 data-number="16"><span class="header-section-number">16</span> Boundary</h1>
+<p>Boundary is the line that must not be crossed.</p>
+<p>It may involve:</p>
+<pre><code>time
+space
+body
+privacy
+emotion
+attention
+sexuality
+money
+status
+role
+commitment
+family
+work
+communication frequency
+topic sensitivity
+decision autonomy</code></pre>
+<p>A boundary can be explicit:</p>
+<pre><code>Do not contact me about this.
+I am not comfortable with that.
+I need time.
+I do not want to discuss this topic.
+I am not interested.</code></pre>
+<p>Or implicit:</p>
+<pre><code>They repeatedly avoid the topic.
+They become tense when intensity rises.
+They stop reciprocating.
+They give minimal replies.
+They physically move away.
+They delay consistently.</code></pre>
+<p>A playbook must be designed to detect and respect boundaries.</p>
+<p>Boundary is not a design obstacle.</p>
+<p>Boundary is part of the design.</p>
+<p>The core rule is:</p>
+<pre><code>If the playbook only works by crossing a boundary, the playbook is invalid.</code></pre>
+<hr>
+</section>
+<section id="boundary-versus-resistance" class="level1" data-number="17">
+<h1 data-number="17"><span class="header-section-number">17</span> Boundary Versus Resistance</h1>
+<p>It is important to distinguish ordinary resistance from boundary.</p>
+<p>Resistance may mean:</p>
+<pre><code>I do not understand yet.
+I disagree.
+I am uncertain.
+I need more evidence.
+I feel some threat.
+I have a different interest.</code></pre>
+<p>Boundary means:</p>
+<pre><code>Do not continue this movement in this way.</code></pre>
+<p>Resistance can sometimes be explored.</p>
+<p>Boundary must be respected.</p>
+<p>A mature playbook may respond to resistance with clarification, reframing, or slower pacing.</p>
+<p>But it responds to boundary with:</p>
+<pre><code>stop
+pause
+reduce intensity
+change topic
+give space
+repair pressure
+exit</code></pre>
+<p>Misreading boundary as resistance is one of the most dangerous playbook errors.</p>
+<hr>
+</section>
+<section id="response-pattern" class="level1" data-number="18">
+<h1 data-number="18"><span class="header-section-number">18</span> Response Pattern</h1>
+<p>A counterpart model should include likely response patterns.</p>
+<p>The question is:</p>
+<pre><code>How does this person tend to respond under different interaction conditions?</code></pre>
+<p>Possible patterns include:</p>
+<pre><code>opens slowly
+responds to directness
+needs time to process
+avoids conflict
+tests consistency
+becomes defensive under criticism
+uses humor to reduce tension
+withdraws when pressured
+becomes warmer after reliability
+requires explicit clarity
+acts before speaking
+says yes too quickly
+struggles to refuse</code></pre>
+<p>Response patterns help design sequence and timing.</p>
+<p>For example:</p>
+<pre><code>If the person needs time to process:
+Do not demand immediate answers.
+
+If the person avoids conflict:
+Make disagreement safer and more specific.
+
+If the person tests consistency:
+Do not overpromise; demonstrate reliability.
+
+If the person says yes too quickly:
+Check for real consent and reduce pressure.
+
+If the person becomes defensive under criticism:
+Begin with shared purpose and specific behavior, not identity attack.</code></pre>
+<p>A playbook should fit the counterpart’s response pattern.</p>
+<p>Otherwise, the same action may create unnecessary friction.</p>
+<hr>
+</section>
+<section id="the-counterpart-model-sheet" class="level1" data-number="19">
+<h1 data-number="19"><span class="header-section-number">19</span> The Counterpart Model Sheet</h1>
+<p>A practical counterpart model can be written as:</p>
+<pre><code>1. Observed Evidence:
+What have they actually said or done?
+
+2. Desire:
+What do they seem to move toward?
+
+3. Fear:
+What do they seem to avoid or protect against?
+
+4. Identity:
+What self-image, role, value, or dignity matters to them?
+
+5. Boundary:
+What must not be crossed?
+
+6. Trust Level:
+How much risk are they currently willing to take with me?
+
+7. Response Pattern:
+How do they tend to respond under pressure, uncertainty, warmth, conflict, or invitation?
+
+8. Interpretation Risk:
+How might they misread my action?
+
+9. Ethical Risk:
+What vulnerability could be exploited, and how do I avoid exploiting it?
+
+10. Design Implication:
+Given this model, what should the playbook do first?</code></pre>
+<p>This sheet turns vague intuition into structured diagnosis.</p>
+<p>It also prevents overconfidence.</p>
+<p>Each item should be marked as:</p>
+<pre><code>observed
+inferred
+uncertain
+unknown</code></pre>
+<p>A responsible model knows its own uncertainty.</p>
+<hr>
+</section>
+<section id="designing-around-desire" class="level1" data-number="20">
+<h1 data-number="20"><span class="header-section-number">20</span> Designing Around Desire</h1>
+<p>To design around desire, ask:</p>
+<pre><code>What legitimate good does this person want from the interaction?</code></pre>
+<p>Then design the sequence to support that good without deception.</p>
+<p>For example:</p>
+<section id="trust-building" class="level2" data-number="20.1">
+<h2 data-number="20.1" class="anchored" data-anchor-id="trust-building"><span class="header-section-number">20.1</span> Trust-Building</h2>
+<p>If the counterpart desires safety:</p>
+<pre><code>Use small commitments.
+Avoid overpromising.
+Communicate clearly.
+Allow verification.
+Do not demand trust.</code></pre>
+</section>
+<section id="repair" class="level2" data-number="20.2">
+<h2 data-number="20.2" class="anchored" data-anchor-id="repair"><span class="header-section-number">20.2</span> Repair</h2>
+<p>If the counterpart desires acknowledgment:</p>
+<pre><code>Name the harm.
+Recognize impact.
+Avoid defensive explanation.
+Ask what repair requires.
+Accept their pace.</code></pre>
+</section>
+<section id="negotiation" class="level2" data-number="20.3">
+<h2 data-number="20.3" class="anchored" data-anchor-id="negotiation"><span class="header-section-number">20.3</span> Negotiation</h2>
+<p>If the counterpart desires fairness:</p>
+<pre><code>Clarify interests.
+Show trade-offs.
+Make criteria explicit.
+Avoid hidden costs.
+Allow clean refusal.</code></pre>
+</section>
+<section id="attraction" class="level2" data-number="20.4">
+<h2 data-number="20.4" class="anchored" data-anchor-id="attraction"><span class="header-section-number">20.4</span> Attraction</h2>
+<p>If the counterpart desires emotional aliveness but also safety:</p>
+<pre><code>Use warmth and curiosity.
+Keep pressure low.
+Watch reciprocity.
+Respect hesitation.
+Avoid destabilizing tactics.</code></pre>
+</section>
+<section id="alliance" class="level2" data-number="20.5">
+<h2 data-number="20.5" class="anchored" data-anchor-id="alliance"><span class="header-section-number">20.5</span> Alliance</h2>
+<p>If the counterpart desires shared purpose and reliability:</p>
+<pre><code>Name common concern.
+Clarify roles.
+Offer concrete contribution.
+Protect mutual benefit.
+Build commitment gradually.</code></pre>
+<p>Designing around desire means creating alignment.</p>
+<p>It does not mean baiting the person.</p>
+<hr>
+</section>
+</section>
+<section id="designing-around-fear" class="level1" data-number="21">
+<h1 data-number="21"><span class="header-section-number">21</span> Designing Around Fear</h1>
+<p>To design around fear, ask:</p>
+<pre><code>What threat might this playbook create for the counterpart?</code></pre>
+<p>Then reduce unnecessary threat.</p>
+<p>For example:</p>
+<section id="if-they-fear-pressure" class="level2" data-number="21.1">
+<h2 data-number="21.1" class="anchored" data-anchor-id="if-they-fear-pressure"><span class="header-section-number">21.1</span> If They Fear Pressure</h2>
+<p>Use:</p>
+<pre><code>low-pressure invitation
+explicit permission to refuse
+slower pacing
+clear exit option</code></pre>
+<p>Avoid:</p>
+<pre><code>urgency
+guilt
+repeated pushing
+interpreting hesitation as consent</code></pre>
+</section>
+<section id="if-they-fear-judgment" class="level2" data-number="21.2">
+<h2 data-number="21.2" class="anchored" data-anchor-id="if-they-fear-judgment"><span class="header-section-number">21.2</span> If They Fear Judgment</h2>
+<p>Use:</p>
+<pre><code>non-shaming language
+specific behavior focus
+private setting
+curiosity before evaluation</code></pre>
+<p>Avoid:</p>
+<pre><code>identity attack
+public correction
+moral superiority
+sarcasm</code></pre>
+</section>
+<section id="if-they-fear-dependency" class="level2" data-number="21.3">
+<h2 data-number="21.3" class="anchored" data-anchor-id="if-they-fear-dependency"><span class="header-section-number">21.3</span> If They Fear Dependency</h2>
+<p>Use:</p>
+<pre><code>autonomy-preserving options
+clear limits
+no forced closeness
+independent choice</code></pre>
+<p>Avoid:</p>
+<pre><code>rescuer posture
+emotional debt
+constant availability as control</code></pre>
+</section>
+<section id="if-they-fear-hidden-cost" class="level2" data-number="21.4">
+<h2 data-number="21.4" class="anchored" data-anchor-id="if-they-fear-hidden-cost"><span class="header-section-number">21.4</span> If They Fear Hidden Cost</h2>
+<p>Use:</p>
+<pre><code>transparent terms
+clear expectations
+explicit trade-offs
+no bait-and-switch</code></pre>
+<p>Avoid:</p>
+<pre><code>vague promises
+strategic ambiguity
+concealed obligations</code></pre>
+<p>Fear-aware design makes interaction safer and more effective.</p>
+<hr>
+</section>
+</section>
+<section id="designing-around-identity" class="level1" data-number="22">
+<h1 data-number="22"><span class="header-section-number">22</span> Designing Around Identity</h1>
+<p>To design around identity, ask:</p>
+<pre><code>How can this person participate without unnecessary humiliation, status loss, or self-betrayal?</code></pre>
+<p>This does not mean protecting false pride at all costs.</p>
+<p>It means removing avoidable identity threat.</p>
+<p>For example:</p>
+<section id="in-correction" class="level2" data-number="22.1">
+<h2 data-number="22.1" class="anchored" data-anchor-id="in-correction"><span class="header-section-number">22.1</span> In Correction</h2>
+<p>Poor design:</p>
+<pre><code>You clearly do not understand this.</code></pre>
+<p>Better design:</p>
+<pre><code>There is one part of the situation that may be easy to miss. Let us look at it.</code></pre>
+</section>
+<section id="in-negotiation" class="level2" data-number="22.2">
+<h2 data-number="22.2" class="anchored" data-anchor-id="in-negotiation"><span class="header-section-number">22.2</span> In Negotiation</h2>
+<p>Poor design:</p>
+<pre><code>You have to back down.</code></pre>
+<p>Better design:</p>
+<pre><code>We may be able to protect your main concern while adjusting the terms.</code></pre>
+</section>
+<section id="in-repair" class="level2" data-number="22.3">
+<h2 data-number="22.3" class="anchored" data-anchor-id="in-repair"><span class="header-section-number">22.3</span> In Repair</h2>
+<p>Poor design:</p>
+<pre><code>You should stop being so sensitive.</code></pre>
+<p>Better design:</p>
+<pre><code>I can see this touched something important. I want to understand it before responding.</code></pre>
+</section>
+<section id="in-attraction" class="level2" data-number="22.4">
+<h2 data-number="22.4" class="anchored" data-anchor-id="in-attraction"><span class="header-section-number">22.4</span> In Attraction</h2>
+<p>Poor design:</p>
+<pre><code>You obviously like me.</code></pre>
+<p>Better design:</p>
+<pre><code>I enjoy this rhythm between us. I want to see whether it feels mutual.</code></pre>
+<p>Identity-aware design allows the counterpart to move without feeling degraded.</p>
+<hr>
+</section>
+</section>
+<section id="designing-around-boundary" class="level1" data-number="23">
+<h1 data-number="23"><span class="header-section-number">23</span> Designing Around Boundary</h1>
+<p>To design around boundary, ask:</p>
+<pre><code>What signs would show that I should slow down or stop?</code></pre>
+<p>A boundary-aware playbook includes:</p>
+<pre><code>low-risk opening
+feedback check
+explicit permission
+reduced intensity when uncertain
+respect for refusal
+no punishment for withdrawal
+clear exit condition</code></pre>
+<p>For example, an attraction playbook should not say:</p>
+<pre><code>If they hesitate, increase tension.</code></pre>
+<p>It should say:</p>
+<pre><code>If they hesitate, reduce intensity and allow space.</code></pre>
+<p>A repair playbook should not say:</p>
+<pre><code>If they do not forgive, explain more until they understand.</code></pre>
+<p>It should say:</p>
+<pre><code>If they do not forgive, continue accountability without demanding emotional release.</code></pre>
+<p>A persuasion playbook should not say:</p>
+<pre><code>If they resist, increase pressure.</code></pre>
+<p>It should say:</p>
+<pre><code>If they resist, diagnose whether the issue is trust, evidence, relevance, cost, or boundary.</code></pre>
+<p>Boundary-aware design protects both people.</p>
+<hr>
+</section>
+<section id="counterpart-modeling-in-different-playbooks" class="level1" data-number="24">
+<h1 data-number="24"><span class="header-section-number">24</span> Counterpart Modeling in Different Playbooks</h1>
+<section id="trust-building-playbook" class="level2" data-number="24.1">
+<h2 data-number="24.1" class="anchored" data-anchor-id="trust-building-playbook"><span class="header-section-number">24.1</span> Trust-Building Playbook</h2>
+<p>Counterpart model asks:</p>
+<pre><code>What makes this person feel safe?
+What evidence do they need before trusting?
+What past inconsistency or harm affects their caution?
+How do they test reliability?
+What kind of pressure would reduce trust?</code></pre>
+<p>Design implication:</p>
+<pre><code>Use small reliable actions before emotional or practical demands.</code></pre>
+</section>
+<section id="relationship-repair-playbook" class="level2" data-number="24.2">
+<h2 data-number="24.2" class="anchored" data-anchor-id="relationship-repair-playbook"><span class="header-section-number">24.2</span> Relationship-Repair Playbook</h2>
+<p>Counterpart model asks:</p>
+<pre><code>What harm did they experience?
+What impact matters most to them?
+What would count as accountability?
+What explanation would sound defensive?
+What pace of repair is acceptable to them?</code></pre>
+<p>Design implication:</p>
+<pre><code>Begin with acknowledgment and impact before explanation or request for forgiveness.</code></pre>
+</section>
+<section id="reputation-building-playbook" class="level2" data-number="24.3">
+<h2 data-number="24.3" class="anchored" data-anchor-id="reputation-building-playbook"><span class="header-section-number">24.3</span> Reputation-Building Playbook</h2>
+<p>Counterpart model asks:</p>
+<pre><code>What does this audience recognize as credible?
+What evidence carries weight?
+What behavior creates memory?
+What would look performative or inflated?</code></pre>
+<p>Design implication:</p>
+<pre><code>Build credibility through repeated visible competence, not self-assertion alone.</code></pre>
+</section>
+<section id="persuasion-playbook" class="level2" data-number="24.4">
+<h2 data-number="24.4" class="anchored" data-anchor-id="persuasion-playbook"><span class="header-section-number">24.4</span> Persuasion Playbook</h2>
+<p>Counterpart model asks:</p>
+<pre><code>What does this person care about?
+What standard do they use to judge?
+What do they distrust?
+What risk do they see?
+What would make the choice feel self-authored?</code></pre>
+<p>Design implication:</p>
+<pre><code>Persuade through relevance, evidence, and autonomy-preserving framing.</code></pre>
+</section>
+<section id="attraction-playbook" class="level2" data-number="24.5">
+<h2 data-number="24.5" class="anchored" data-anchor-id="attraction-playbook"><span class="header-section-number">24.5</span> Attraction Playbook</h2>
+<p>Counterpart model asks:</p>
+<pre><code>What kind of attention feels welcome?
+What kind of intensity feels unsafe?
+Is there reciprocity?
+What signals indicate comfort?
+What signals indicate withdrawal?
+What boundary must be protected?</code></pre>
+<p>Design implication:</p>
+<pre><code>Move only through mutual signal; do not escalate from ambiguity alone.</code></pre>
+</section>
+<section id="negotiation-playbook" class="level2" data-number="24.6">
+<h2 data-number="24.6" class="anchored" data-anchor-id="negotiation-playbook"><span class="header-section-number">24.6</span> Negotiation Playbook</h2>
+<p>Counterpart model asks:</p>
+<pre><code>What are their interests?
+What constraints bind them?
+What outcome protects their dignity?
+What concession would feel unfair?
+What information do they need for real agreement?</code></pre>
+<p>Design implication:</p>
+<pre><code>Move from positions to interests before proposing trade-offs.</code></pre>
+</section>
+<section id="alliance-building-playbook" class="level2" data-number="24.7">
+<h2 data-number="24.7" class="anchored" data-anchor-id="alliance-building-playbook"><span class="header-section-number">24.7</span> Alliance-Building Playbook</h2>
+<p>Counterpart model asks:</p>
+<pre><code>What shared concern exists?
+What commitment level is realistic?
+What do they need to trust coordination?
+What role fits their identity and incentives?
+What would make the alliance feel one-sided?</code></pre>
+<p>Design implication:</p>
+<pre><code>Build shared purpose, mutual contribution, and clear role commitment gradually.</code></pre>
+<hr>
+</section>
+</section>
+<section id="the-danger-of-overmodeling" class="level1" data-number="25">
+<h1 data-number="25"><span class="header-section-number">25</span> The Danger of Overmodeling</h1>
+<p>Counterpart modeling can become excessive.</p>
+<p>Overmodeling happens when the actor treats every behavior as a hidden signal and becomes trapped in interpretation.</p>
+<p>For example:</p>
+<pre><code>They replied after two hours. What does that mean?
+They used a period. Are they angry?
+They smiled once. Is that attraction?
+They did not ask back. Are they uninterested?
+They changed tone. Did I lose position?</code></pre>
+<p>This creates anxiety and distortion.</p>
+<p>Not every action has deep meaning.<br>
+Not every delay is a signal.<br>
+Not every silence is rejection.<br>
+Not every warmth is attraction.<br>
+Not every disagreement is hostility.</p>
+<p>A good model should simplify, not create obsession.</p>
+<p>The rule is:</p>
+<pre><code>Model patterns, not isolated fragments.</code></pre>
+<p>Use evidence across time.</p>
+<p>Look for stable tendencies, repeated signals, and direct statements.</p>
+<p>When evidence is unclear, clarify or slow down.</p>
+<p>Do not build a strategy on tiny signs.</p>
+<hr>
+</section>
+<section id="the-danger-of-cold-modeling" class="level1" data-number="26">
+<h1 data-number="26"><span class="header-section-number">26</span> The Danger of Cold Modeling</h1>
+<p>The opposite danger is cold modeling.</p>
+<p>Cold modeling treats the counterpart as a system to optimize.</p>
+<p>It asks:</p>
+<pre><code>What lever moves this person?
+What vulnerability can be used?
+What fear can be activated?
+What desire can be exploited?</code></pre>
+<p>This is ethically corrupt.</p>
+<p>It may be effective in the short term, but it damages trust, dignity, and the actor’s own moral structure.</p>
+<p>Counterpart modeling must remain human.</p>
+<p>The person being modeled is not a machine. They are a subject with their own interiority, agency, history, and right to refuse.</p>
+<p>A useful ethical check is:</p>
+<pre><code>Am I modeling this person to understand them better, or to bypass their freedom?</code></pre>
+<p>If the purpose is bypass, the playbook should stop.</p>
+<hr>
+</section>
+<section id="the-counterpart-model-must-be-revisable" class="level1" data-number="27">
+<h1 data-number="27"><span class="header-section-number">27</span> The Counterpart Model Must Be Revisable</h1>
+<p>People change across situations.</p>
+<p>A person may be open in friendship and guarded at work.<br>
+They may be confident publicly and insecure privately.<br>
+They may be direct in negotiation and avoidant in intimacy.<br>
+They may be calm when rested and reactive when exhausted.<br>
+They may trust one person and distrust another.<br>
+They may respond differently after harm, stress, success, or loss.</p>
+<p>Therefore, a counterpart model is always provisional.</p>
+<p>The model should update through feedback.</p>
+<pre><code>Initial model
+→ low-risk action
+→ feedback
+→ model revision
+→ adjusted sequence</code></pre>
+<p>For example:</p>
+<pre><code>Initial model:
+They are uninterested.
+
+Feedback:
+They initiate contact later and explain they were overwhelmed.
+
+Revision:
+The issue may be timing and capacity, not lack of interest.</code></pre>
+<p>Or:</p>
+<pre><code>Initial model:
+They are angry because they misunderstood me.
+
+Feedback:
+They describe specific repeated harm.
+
+Revision:
+The issue is not misunderstanding; it is repair.</code></pre>
+<p>Or:</p>
+<pre><code>Initial model:
+They oppose the proposal.
+
+Feedback:
+They support the goal but fear implementation risk.
+
+Revision:
+The issue is not opposition; it is risk control.</code></pre>
+<p>A model that cannot update becomes projection.</p>
+<hr>
+</section>
+<section id="counterpart-modeling-and-self-modeling" class="level1" data-number="28">
+<h1 data-number="28"><span class="header-section-number">28</span> Counterpart Modeling and Self-Modeling</h1>
+<p>Counterpart modeling also requires self-modeling.</p>
+<p>The actor must ask:</p>
+<pre><code>What am I bringing into this interaction?
+What desire, fear, identity, or wound is shaping my interpretation?
+Where am I likely to project?
+What outcome am I attached to?
+What feedback do I not want to see?</code></pre>
+<p>Without self-modeling, counterpart modeling becomes contaminated.</p>
+<p>For example:</p>
+<pre><code>If I fear rejection, I may read delay as rejection.
+
+If I desire control, I may read boundary as resistance.
+
+If I need validation, I may read politeness as attraction.
+
+If I feel guilt, I may rush repair to relieve myself.
+
+If I need to win, I may read disagreement as disrespect.</code></pre>
+<p>A playbook is only as clear as the mind designing it.</p>
+<p>Therefore, before modeling the counterpart, the actor should identify their own impulse.</p>
+<pre><code>My desire:
+What do I want from them?
+
+My fear:
+What response am I afraid of?
+
+My identity:
+What self-image am I trying to protect?
+
+My boundary:
+What should I not accept?
+
+My ethical risk:
+How might my desire make me push too far?</code></pre>
+<p>This makes counterpart modeling more honest.</p>
+<hr>
+</section>
+<section id="practical-method-building-the-model" class="level1" data-number="29">
+<h1 data-number="29"><span class="header-section-number">29</span> Practical Method: Building the Model</h1>
+<p>A simple method:</p>
+<section id="step-1-collect-evidence" class="level2" data-number="29.1">
+<h2 data-number="29.1" class="anchored" data-anchor-id="step-1-collect-evidence"><span class="header-section-number">29.1</span> Step 1 — Collect Evidence</h2>
+<p>Write only what has been observed.</p>
+<pre><code>What did they say?
+What did they do?
+What repeated pattern appears?
+What changed recently?
+What is directly known?</code></pre>
+</section>
+<section id="step-2-separate-inference-from-fact" class="level2" data-number="29.2">
+<h2 data-number="29.2" class="anchored" data-anchor-id="step-2-separate-inference-from-fact"><span class="header-section-number">29.2</span> Step 2 — Separate Inference From Fact</h2>
+<p>Mark each claim:</p>
+<pre><code>observed
+inferred
+uncertain
+unknown</code></pre>
+</section>
+<section id="step-3-identify-desire" class="level2" data-number="29.3">
+<h2 data-number="29.3" class="anchored" data-anchor-id="step-3-identify-desire"><span class="header-section-number">29.3</span> Step 3 — Identify Desire</h2>
+<p>Ask:</p>
+<pre><code>What do they seem to want more of?
+What state do they move toward?
+What outcome would feel valuable to them?</code></pre>
+</section>
+<section id="step-4-identify-fear" class="level2" data-number="29.4">
+<h2 data-number="29.4" class="anchored" data-anchor-id="step-4-identify-fear"><span class="header-section-number">29.4</span> Step 4 — Identify Fear</h2>
+<p>Ask:</p>
+<pre><code>What do they seem to avoid?
+What would feel threatening?
+What would make them defensive?</code></pre>
+</section>
+<section id="step-5-identify-identity" class="level2" data-number="29.5">
+<h2 data-number="29.5" class="anchored" data-anchor-id="step-5-identify-identity"><span class="header-section-number">29.5</span> Step 5 — Identify Identity</h2>
+<p>Ask:</p>
+<pre><code>How do they need to see themselves here?
+What would embarrass, diminish, or contradict that self-image?</code></pre>
+</section>
+<section id="step-6-identify-boundary" class="level2" data-number="29.6">
+<h2 data-number="29.6" class="anchored" data-anchor-id="step-6-identify-boundary"><span class="header-section-number">29.6</span> Step 6 — Identify Boundary</h2>
+<p>Ask:</p>
+<pre><code>What explicit or implicit limits have appeared?
+What should not be pushed?</code></pre>
+</section>
+<section id="step-7-predict-signal-interpretation" class="level2" data-number="29.7">
+<h2 data-number="29.7" class="anchored" data-anchor-id="step-7-predict-signal-interpretation"><span class="header-section-number">29.7</span> Step 7 — Predict Signal Interpretation</h2>
+<p>Ask:</p>
+<pre><code>If I take this action, how might they interpret it?
+What unintended signal could it send?</code></pre>
+</section>
+<section id="step-8-choose-first-low-risk-move" class="level2" data-number="29.8">
+<h2 data-number="29.8" class="anchored" data-anchor-id="step-8-choose-first-low-risk-move"><span class="header-section-number">29.8</span> Step 8 — Choose First Low-Risk Move</h2>
+<p>Ask:</p>
+<pre><code>What action tests the model without forcing the counterpart?</code></pre>
+</section>
+<section id="step-9-read-feedback" class="level2" data-number="29.9">
+<h2 data-number="29.9" class="anchored" data-anchor-id="step-9-read-feedback"><span class="header-section-number">29.9</span> Step 9 — Read Feedback</h2>
+<p>Ask:</p>
+<pre><code>Did the response confirm, weaken, or revise the model?</code></pre>
+</section>
+<section id="step-10-adjust-or-stop" class="level2" data-number="29.10">
+<h2 data-number="29.10" class="anchored" data-anchor-id="step-10-adjust-or-stop"><span class="header-section-number">29.10</span> Step 10 — Adjust or Stop</h2>
+<p>Ask:</p>
+<pre><code>Should the sequence continue, slow down, shift, repair, or exit?</code></pre>
+<p>This method keeps the playbook grounded.</p>
+<hr>
+</section>
+</section>
+<section id="example-counterpart-model-for-repair" class="level1" data-number="30">
+<h1 data-number="30"><span class="header-section-number">30</span> Example: Counterpart Model for Repair</h1>
+<pre><code>Situation:
+I missed an important commitment and the other person is hurt.
+
+Observed Evidence:
+They said, "I cannot rely on you."
+They have replied briefly since then.
+They avoided making another plan.
+
+Desire:
+They likely want reliability, acknowledgment, and evidence of change.
+
+Fear:
+They may fear being disappointed again or manipulated by apology.
+
+Identity:
+They may need to see themselves as someone who has standards and does not accept repeated disrespect.
+
+Boundary:
+Do not demand immediate forgiveness.
+Do not minimize the impact.
+Do not pressure them to return to normal.
+
+Response Pattern:
+They withdraw when hurt and watch behavior over time.
+
+Design Implication:
+The playbook should begin with specific acknowledgment, responsibility, and a concrete reliability change, not emotional pleading.</code></pre>
+<p>A poor sequence would say:</p>
+<pre><code>Please stop being upset. I said I am sorry.</code></pre>
+<p>A better sequence would say:</p>
+<pre><code>I missed what I committed to, and I understand why that made me unreliable to you. I will not ask you to trust this immediately. I will change the specific behavior and let the evidence show over time.</code></pre>
+<hr>
+</section>
+<section id="example-counterpart-model-for-persuasion" class="level1" data-number="31">
+<h1 data-number="31"><span class="header-section-number">31</span> Example: Counterpart Model for Persuasion</h1>
+<pre><code>Situation:
+I want someone to consider a proposal.
+
+Observed Evidence:
+They asked about risk.
+They challenged the timeline.
+They did not reject the goal itself.
+
+Desire:
+They likely want a good outcome without uncontrolled downside.
+
+Fear:
+They fear hidden cost, failed execution, or reputational damage.
+
+Identity:
+They may see themselves as responsible, careful, and rational.
+
+Boundary:
+Do not pressure them into a rushed decision.
+Do not dismiss their concerns as negativity.
+
+Response Pattern:
+They become more open when risk is clearly mapped.
+
+Design Implication:
+The playbook should begin with risk acknowledgment and options, not enthusiasm alone.</code></pre>
+<p>A poor sequence would say:</p>
+<pre><code>You are overthinking this.</code></pre>
+<p>A better sequence would say:</p>
+<pre><code>Your risk concern is valid. Let me separate the upside, the execution risk, and the fallback options so the decision is not blind.</code></pre>
+<hr>
+</section>
+<section id="example-counterpart-model-for-attraction" class="level1" data-number="32">
+<h1 data-number="32"><span class="header-section-number">32</span> Example: Counterpart Model for Attraction</h1>
+<pre><code>Situation:
+There is light warmth, but mutual interest is unclear.
+
+Observed Evidence:
+They smile and continue conversation.
+They sometimes initiate.
+They have not responded to more personal hints.
+They keep some distance.
+
+Desire:
+They may enjoy attention, humor, and comfortable rhythm.
+
+Fear:
+They may fear pressure, awkwardness, or unwanted escalation.
+
+Identity:
+They may want to remain composed and not appear too available.
+
+Boundary:
+Do not interpret politeness as consent.
+Do not escalate without reciprocal signal.
+Do not punish distance.
+
+Response Pattern:
+They open gradually when the tone is safe and non-demanding.
+
+Design Implication:
+The playbook should stay light, observe reciprocity, and make space for voluntary approach.</code></pre>
+<p>A poor sequence would say:</p>
+<pre><code>They are shy, so I should push more.</code></pre>
+<p>A better sequence would say:</p>
+<pre><code>There is not enough evidence for escalation. Continue warmth, reduce pressure, and watch whether they initiate or deepen.</code></pre>
+<hr>
+</section>
+<section id="example-counterpart-model-for-negotiation" class="level1" data-number="33">
+<h1 data-number="33"><span class="header-section-number">33</span> Example: Counterpart Model for Negotiation</h1>
+<pre><code>Situation:
+Two sides disagree about terms.
+
+Observed Evidence:
+They rejected the first offer.
+They emphasized fairness.
+They said the timeline is difficult.
+They did not reject cooperation itself.
+
+Desire:
+They want fairness, predictability, and respect for constraints.
+
+Fear:
+They fear being exploited or locked into a bad commitment.
+
+Identity:
+They want to be seen as competent and not easily pushed.
+
+Boundary:
+Do not use pressure or artificial urgency.
+Do not frame concession as defeat.
+
+Response Pattern:
+They engage when options are concrete and trade-offs are explicit.
+
+Design Implication:
+The sequence should move from positions to interests, then to multiple options.</code></pre>
+<p>A poor sequence would say:</p>
+<pre><code>This is the best you are going to get, take it or leave it.</code></pre>
+<p>A better sequence would say:</p>
+<pre><code>Let us separate the pieces: timeline, cost, responsibility, and upside. If one part is hard, we may be able to adjust another.</code></pre>
+<hr>
+</section>
+<section id="common-errors-in-counterpart-modeling" class="level1" data-number="34">
+<h1 data-number="34"><span class="header-section-number">34</span> Common Errors in Counterpart Modeling</h1>
+<section id="error-1-modeling-from-desire" class="level2" data-number="34.1">
+<h2 data-number="34.1" class="anchored" data-anchor-id="error-1-modeling-from-desire"><span class="header-section-number">34.1</span> Error 1: Modeling From Desire</h2>
+<p>The actor wants a result, so they interpret evidence to support that result.</p>
+<pre><code>I want them to be interested, so I read politeness as attraction.</code></pre>
+</section>
+<section id="error-2-modeling-from-fear" class="level2" data-number="34.2">
+<h2 data-number="34.2" class="anchored" data-anchor-id="error-2-modeling-from-fear"><span class="header-section-number">34.2</span> Error 2: Modeling From Fear</h2>
+<p>The actor fears rejection, so they interpret ambiguity negatively.</p>
+<pre><code>They replied late, so they must not care.</code></pre>
+</section>
+<section id="error-3-ignoring-explicit-statements" class="level2" data-number="34.3">
+<h2 data-number="34.3" class="anchored" data-anchor-id="error-3-ignoring-explicit-statements"><span class="header-section-number">34.3</span> Error 3: Ignoring Explicit Statements</h2>
+<p>The counterpart says no, but the actor treats it as a hidden yes.</p>
+<pre><code>They said they need space, but I think they want me to prove persistence.</code></pre>
+<p>This is dangerous.</p>
+</section>
+<section id="error-4-overpsychologizing" class="level2" data-number="34.4">
+<h2 data-number="34.4" class="anchored" data-anchor-id="error-4-overpsychologizing"><span class="header-section-number">34.4</span> Error 4: Overpsychologizing</h2>
+<p>The actor turns simple behavior into deep diagnosis.</p>
+<pre><code>They did not reply because they have an avoidant attachment pattern and fear intimacy.</code></pre>
+<p>Maybe.<br>
+Or maybe they were busy.</p>
+</section>
+<section id="error-5-ignoring-power" class="level2" data-number="34.5">
+<h2 data-number="34.5" class="anchored" data-anchor-id="error-5-ignoring-power"><span class="header-section-number">34.5</span> Error 5: Ignoring Power</h2>
+<p>The actor assumes consent or agreement is free when power asymmetry may create compliance.</p>
+<pre><code>They agreed, so they must be comfortable.</code></pre>
+<p>But they may have felt unable to refuse.</p>
+</section>
+<section id="error-6-treating-vulnerability-as-leverage" class="level2" data-number="34.6">
+<h2 data-number="34.6" class="anchored" data-anchor-id="error-6-treating-vulnerability-as-leverage"><span class="header-section-number">34.6</span> Error 6: Treating Vulnerability as Leverage</h2>
+<p>The actor notices insecurity and uses it to gain control.</p>
+<p>This crosses the ethical line.</p>
+</section>
+<section id="error-7-freezing-the-model" class="level2" data-number="34.7">
+<h2 data-number="34.7" class="anchored" data-anchor-id="error-7-freezing-the-model"><span class="header-section-number">34.7</span> Error 7: Freezing the Model</h2>
+<p>The actor refuses to update after feedback.</p>
+<pre><code>I know what they really mean.</code></pre>
+<p>This turns modeling into projection.</p>
+<hr>
+</section>
+</section>
+<section id="ethical-use-of-counterpart-models" class="level1" data-number="35">
+<h1 data-number="35"><span class="header-section-number">35</span> Ethical Use of Counterpart Models</h1>
+<p>A counterpart model should be used to improve interaction quality.</p>
+<p>It should help us:</p>
+<pre><code>choose respectful timing
+avoid unnecessary threat
+preserve dignity
+reduce misinterpretation
+support clear consent
+design better repair
+communicate in a way the person can receive
+notice when to stop</code></pre>
+<p>It should not be used to:</p>
+<pre><code>bypass refusal
+exploit insecurity
+create dependency
+manufacture jealousy
+pressure through fear
+trap someone in obligation
+simulate intimacy
+hide material information</code></pre>
+<p>The ethical question is:</p>
+<pre><code>Does this model help the other person remain more free, informed, and respected?
+Or does it help me reduce their freedom?</code></pre>
+<p>This question should be asked before using any powerful insight about the counterpart.</p>
+<hr>
+</section>
+<section id="chapter-summary" class="level1" data-number="36">
+<h1 data-number="36"><span class="header-section-number">36</span> Chapter Summary</h1>
+<p>This chapter introduced counterpart modeling as the second foundation of playbook design.</p>
+<p>The central claims are:</p>
+<pre><code>1. A playbook must be designed around the counterpart, not only around the actor’s goal.
+
+2. The counterpart is not a target; they are an agent who interprets, responds, refuses, accepts, and changes the field.
+
+3. A basic counterpart model includes desire, fear, identity, boundary, and response pattern.
+
+4. Good modeling separates observed evidence, repeated pattern, contextual inference, unverified hypothesis, and projection.
+
+5. Desire shows what the counterpart moves toward.
+
+6. Fear shows what the counterpart protects against.
+
+7. Identity shows what self-image, role, dignity, or value they need to preserve.
+
+8. Boundary shows what must not be crossed.
+
+9. Response pattern shows how they tend to react under pressure, warmth, uncertainty, conflict, or invitation.
+
+10. A counterpart model must remain revisable through feedback.
+
+11. Counterpart modeling requires self-modeling, because our own desire and fear can distort interpretation.
+
+12. Ethical modeling helps preserve agency, dignity, consent, and the right to refuse.</code></pre>
+<p>The core model of this chapter is:</p>
+<pre><code>Observed Evidence
+→ Desire
+→ Fear
+→ Identity
+→ Boundary
+→ Response Pattern
+→ Design Implication
+→ Low-Risk Test
+→ Feedback
+→ Model Revision</code></pre>
+<p>Counterpart modeling turns interaction strategy away from self-centered action and toward relational intelligence.</p>
+<p>The next chapter moves from modeling the counterpart to selecting mechanics.</p>
+<p>Once we understand the goal, starting position, desired state, and counterpart model, we must ask:</p>
+<pre><code>Which interaction actions fit this field?
+Which mechanics should be used?
+Which mechanics should be avoided?
+How should questions, silence, disclosure, timing, framing, repair, refusal, or distance be selected?</code></pre>
+<p>That is the task of Chapter 5.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./p2.html" class="pagination-link" aria-label="Part II — Playbook Design">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Part II — Playbook Design</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./cp5.html" class="pagination-link" aria-label="Mechanics Selection">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Mechanics Selection</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
